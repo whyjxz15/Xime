@@ -263,6 +263,7 @@ internal fun parseKeyBinding(
     var swipeLeft: KeyAction? = null
     var swipeRight: KeyAction? = null
     var width: Float? = null
+    var height: Float? = null
     var cornerRadius: Int? = null
     var background: KeyColor? = null
     var backgroundDark: KeyColor? = null
@@ -278,13 +279,14 @@ internal fun parseKeyBinding(
             "swipe_left" -> swipeLeft = parseKeyAction(vNode, GestureAction.COMMIT, presets)
             "swipe_right" -> swipeRight = parseKeyAction(vNode, GestureAction.COMMIT, presets)
             "width" -> width = scalar?.toFloatOrNull()
+            "height" -> height = scalar?.toFloatOrNull()
             // 按键级外观覆盖：不写则完全沿用键盘级/主题默认，默认样式不变
             "corner_radius" -> cornerRadius = scalar?.toIntOrNull()
             "background" -> background = scalar?.let(::parseKeyColor)
             "background_dark" -> backgroundDark = scalar?.let(::parseKeyColor)
         }
     }
-    return KeyBinding(tap, doubleTap, longPress, swipeUp, swipeDown, swipeLeft, swipeRight, width,
+    return KeyBinding(tap, doubleTap, longPress, swipeUp, swipeDown, swipeLeft, swipeRight, width, height,
         cornerRadius, background, backgroundDark)
 }
 

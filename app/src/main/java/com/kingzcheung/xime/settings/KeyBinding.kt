@@ -59,6 +59,7 @@ internal val KEY_COLOR_TOKENS: Set<String> = setOf(
  * 一个键的手势绑定表。
  *
  * @param width 布局宽度权重；null 时功能键用内置默认宽度、字母键为 1
+ * @param height 键高倍率（1.0 = 标准键高，0.67 ≈ 2/3 矮键）；null = 标准键高
  * @param cornerRadius 该键的圆角半径（dp）；null = 沿用键盘级圆角
  * @param background 该键背景色（固定颜色或主题色记号）；null = 沿用主题按键底色
  * @param backgroundDark 暗色模式下的该键背景色；null = 沿用 [background]
@@ -72,6 +73,7 @@ class KeyBinding(
     val swipeLeft: KeyAction? = null,
     val swipeRight: KeyAction? = null,
     val width: Float? = null,
+    val height: Float? = null,
     val cornerRadius: Int? = null,
     val background: KeyColor? = null,
     val backgroundDark: KeyColor? = null,

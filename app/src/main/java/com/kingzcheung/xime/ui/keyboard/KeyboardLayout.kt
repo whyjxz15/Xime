@@ -1891,6 +1891,8 @@ fun KeyboardRowWithConfig(
             val keyBackground = keyStyle.background ?: config.keyBackgroundColor
             val keyText = keyStyle.textColor ?: config.keyTextColor
             val keyRadius = keyStyle.cornerRadius ?: LocalKeyCornerRadius.current
+            // 键高倍率：<1 时按键矮于标准键高（如数字行 0.67），未配置 = 标准高度
+            val keyHeightMultiplier = KeysConfigHelper.getKeyGesture(key, isAsciiMode)?.height ?: 1f
 
             CompositionLocalProvider(LocalKeyCornerRadius provides keyRadius) {
                 if (compactButton) {
@@ -1921,6 +1923,7 @@ fun KeyboardRowWithConfig(
                         shadowEnabled = config.shadowEnabled,
                         shadowElevation = config.shadowElevation,
                         shadowShapeRadius = keyStyle.cornerRadius ?: config.shadowShapeRadius,
+                        keyHeightMultiplier = keyHeightMultiplier,
                     )
                 } else {
                 SwipeableKeyButton(
@@ -1951,6 +1954,7 @@ fun KeyboardRowWithConfig(
                     shadowEnabled = config.shadowEnabled,
                     shadowElevation = config.shadowElevation,
                     shadowShapeRadius = keyStyle.cornerRadius ?: config.shadowShapeRadius,
+                    keyHeightMultiplier = keyHeightMultiplier,
                 )
                 }
             }

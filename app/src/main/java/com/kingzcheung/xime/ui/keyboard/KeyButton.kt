@@ -10,6 +10,7 @@ import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.offset
@@ -28,6 +29,7 @@ import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.staticCompositionLocalOf
 import com.kingzcheung.xime.correction.KeyTapLogger
+import com.kingzcheung.xime.keyboard.KeyboardDimensions
 import com.kingzcheung.xime.settings.ButtonLayout
 import com.kingzcheung.xime.ui.theme.LocalGlassKeyAlpha
 import com.kingzcheung.xime.ui.theme.glassRim
@@ -566,6 +568,8 @@ fun SwipeableKeyButton(
     /** TalkBack 状态播报 */
     a11yState: String? = null,
     labelScale: Float = 1f,
+    /** 键高倍率；<1 时按键矮于标准键高（如数字行 0.67），默认 1 = 标准高度 */
+    keyHeightMultiplier: Float = 1f,
 ) {
     var isPressed by remember { mutableStateOf(false) }
     var dragOffsetY by remember { mutableStateOf(0f) }
@@ -661,7 +665,10 @@ fun SwipeableKeyButton(
 
     BoxWithConstraints(
         modifier = modifier
-            .fillMaxHeight()
+            .then(
+                if (keyHeightMultiplier < 1f) Modifier.height((KeyboardDimensions.KeyHeight * keyHeightMultiplier).dp)
+                else Modifier.fillMaxHeight()
+            )
             .fillMaxWidth()
             .pointerInput(Unit) {
                 detectDragGestures(
@@ -1848,6 +1855,8 @@ fun SwipeableKeyButtonLandscape(
     shadowElevation: Dp = 1.dp,
     shadowShapeRadius: Dp = 8.dp,
     labelScale: Float = 1f,
+    /** 键高倍率；<1 时按键矮于标准键高（如数字行 0.67），默认 1 = 标准高度 */
+    keyHeightMultiplier: Float = 1f,
 ) {
     var isPressed by remember { mutableStateOf(false) }
     var dragOffsetY by remember { mutableStateOf(0f) }
@@ -1940,7 +1949,10 @@ fun SwipeableKeyButtonLandscape(
 
     BoxWithConstraints(
         modifier = modifier
-            .fillMaxHeight()
+            .then(
+                if (keyHeightMultiplier < 1f) Modifier.height((KeyboardDimensions.KeyHeight * keyHeightMultiplier).dp)
+                else Modifier.fillMaxHeight()
+            )
             .fillMaxWidth()
             // 拖拽检测必须放在点击/长按检测之前（外层）：指针 Main pass 由内层先收到事件，
             // 这样抬手先交给点击/长按分支（此时 dragActivated 仍为 true，不会误判成 tap），
