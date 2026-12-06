@@ -3,7 +3,6 @@ package com.kingzcheung.xime.service
 import android.content.Context
 import android.content.SharedPreferences
 import android.media.AudioAttributes
-import android.media.AudioManager
 import android.media.SoundPool
 import android.os.Build
 import android.os.VibrationEffect
@@ -61,21 +60,16 @@ class FeedbackManager(private val context: Context) {
 
     fun initialize() {
         hasAmplitudeControl = Build.VERSION.SDK_INT >= Build.VERSION_CODES.O && vibrator.hasAmplitudeControl()
-        initSoundPool()
         loadSettings()
         registerPrefsListener()
     }
 
-    fun release() {
-        prefsListener?.let {
-            SettingsPreferences.getPrefsPublic(context).unregisterOnSharedPreferenceChangeListener(it)
-        }
-        soundPool?.release()
-        soundPool = null
-        feedbackScope.cancel()
-    }
-
-    private fun initSoundPool() {
+    /**
+     * 按键音池懒加载：仅在需要播放且设置开启时创建，避免 IME 常驻期间
+     * 无条件持有音频会话（无声状态下零音频开销）。
+     */
+    private fun ensureSoundPool() {
+        soundPool?.let { return }
         val attrs = AudioAttributes.Builder()
             .setUsage(AudioAttributes.USAGE_ASSISTANCE_SONIFICATION)
             .setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION)
@@ -93,6 +87,21 @@ class FeedbackManager(private val context: Context) {
         }
     }
 
+    /** 释放按键音池（关闭按键音或 IME 销毁时调用），清空已加载的音频资源。 */
+    private fun releaseSoundPool() {
+        soundPool?.release()
+        soundPool = null
+        soundIds.clear()
+    }
+
+    fun release() {
+        prefsListener?.let {
+            SettingsPreferences.getPrefsPublic(context).unregisterOnSharedPreferenceChangeListener(it)
+        }
+        releaseSoundPool()
+        feedbackScope.cancel()
+    }
+
     private fun loadSettings() {
         soundEnabled = SettingsPreferences.isSoundEnabled(context)
         soundVolume = SettingsPreferences.getSoundVolume(context)
@@ -108,7 +117,10 @@ class FeedbackManager(private val context: Context) {
         val prefs = SettingsPreferences.getPrefsPublic(context)
         prefsListener = SharedPreferences.OnSharedPreferenceChangeListener { _, key ->
             when (key) {
-                "sound_enabled" -> soundEnabled = SettingsPreferences.isSoundEnabled(context)
+                "sound_enabled" -> {
+                    soundEnabled = SettingsPreferences.isSoundEnabled(context)
+                    if (!soundEnabled) releaseSoundPool()
+                }
                 "sound_volume" -> soundVolume = SettingsPreferences.getSoundVolume(context)
                 "haptic_mode" -> hapticMode = HapticMode.fromValue(SettingsPreferences.getHapticMode(context))
                 "haptic_on_keyup" -> hapticOnKeyUp = SettingsPreferences.isHapticOnKeyUp(context)
@@ -124,6 +136,7 @@ class FeedbackManager(private val context: Context) {
     fun playKeySound(keyType: String = "standard") {
         if (!soundEnabled) return
 
+        ensureSoundPool()
         val pool = soundPool ?: return
         val soundId = soundIds[keyType] ?: soundIds["standard"] ?: return
         val volume = soundVolume / 100f
