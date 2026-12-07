@@ -532,16 +532,16 @@ keyboard:
       "*": { width: 1.5 }
       "/": { width: 1.5 }
       # 数字与 0 列（权重 0 均分 → 2.333）
-      "1": { width: 2.333, height: 0.67 }
-      "2": { width: 2.333, height: 0.67 }
-      "3": { width: 2.333, height: 0.67 }
-      "4": { width: 2.333, height: 0.67 }
-      "5": { width: 2.333, height: 0.67 }
-      "6": { width: 2.333, height: 0.67 }
-      "7": { width: 2.333, height: 0.67 }
-      "8": { width: 2.333, height: 0.67 }
-      "9": { width: 2.333, height: 0.67 }
-      "0": { width: 2.333, height: 0.67 }
+      "1": { width: 2.333 }
+      "2": { width: 2.333 }
+      "3": { width: 2.333 }
+      "4": { width: 2.333 }
+      "5": { width: 2.333 }
+      "6": { width: 2.333 }
+      "7": { width: 2.333 }
+      "8": { width: 2.333 }
+      "9": { width: 2.333 }
+      "0": { width: 2.333 }
       # 底行：ABC 返回字母、逗号、符号入口、等号、句号、换行
       back: { width: 1.5, tap: { label: "ABC" } }
       ",": { width: 1.0 }
@@ -556,18 +556,3 @@ keyboard:
         corner_radius: 40
         background: accent
         tap: { action: send_rime, value: enter, label: "换行" }
-
-
-  # 1–0 数字键矮键：height 0.67（键高参数）
-  common_symbols:
-    keys:
-      "1": { height: 0.67 }
-      "2": { height: 0.67 }
-      "3": { height: 0.67 }
-      "4": { height: 0.67 }
-      "5": { height: 0.67 }
-      "6": { height: 0.67 }
-      "7": { height: 0.67 }
-      "8": { height: 0.67 }
-      "9": { height: 0.67 }
-      "0": { height: 0.67 }

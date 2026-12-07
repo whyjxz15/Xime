@@ -381,17 +381,6 @@ keyboard:
         - [back, "0", space_key]
       right: [delete, ".", "@", enter]
     keys:
-      # 1–0 数字键矮键：height 0.67
-      "1": { height: 0.67 }
-      "2": { height: 0.67 }
-      "3": { height: 0.67 }
-      "4": { height: 0.67 }
-      "5": { height: 0.67 }
-      "6": { height: 0.67 }
-      "7": { height: 0.67 }
-      "8": { height: 0.67 }
-      "9": { height: 0.67 }
-      "0": { height: 0.67 }
       # 数字面板的返回键：配置 label 后显示文字（不配是返回图标）
       back: { tap: { label: "返回" } }
       open_symbols: { tap: { label: "符" } }
@@ -420,17 +409,6 @@ keyboard:
         - [open_symbols, "。", "，", "、", "?", "!", ".", delete]
         - [back, emoji, number, space_key, enter]
     keys:
-      # 1–0 数字键矮键：height 0.67
-      "1": { height: 0.67 }
-      "2": { height: 0.67 }
-      "3": { height: 0.67 }
-      "4": { height: 0.67 }
-      "5": { height: 0.67 }
-      "6": { height: 0.67 }
-      "7": { height: 0.67 }
-      "8": { height: 0.67 }
-      "9": { height: 0.67 }
-      "0": { height: 0.67 }
       open_symbols: { width: 1.2, tap: { label: "符" } }
       delete: { width: 1.2 }
       back: { width: 1.45, tap: { label: "返回" } }

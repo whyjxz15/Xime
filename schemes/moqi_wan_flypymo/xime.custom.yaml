@@ -502,31 +502,3 @@ keyboard:
       enter: { width: 1.2, tap: { action: enter } }
       comma: { tap: { label: ",", value: "," }, swipe_up: { label: ".", value: "." } }
       earth: { tap: { label: "@language", action: toggle_ascii }, long_press: { display: "bubble", values: [ { label: "选择输入法", action: command, value: show_ime_picker } ] } }
-
-  # 1–0 数字键矮键：height 0.67（键高参数）
-  number:
-    keys:
-      "1": { height: 0.67 }
-      "2": { height: 0.67 }
-      "3": { height: 0.67 }
-      "4": { height: 0.67 }
-      "5": { height: 0.67 }
-      "6": { height: 0.67 }
-      "7": { height: 0.67 }
-      "8": { height: 0.67 }
-      "9": { height: 0.67 }
-      "0": { height: 0.67 }
-
-  # 1–0 数字键矮键：height 0.67（键高参数）
-  common_symbols:
-    keys:
-      "1": { height: 0.67 }
-      "2": { height: 0.67 }
-      "3": { height: 0.67 }
-      "4": { height: 0.67 }
-      "5": { height: 0.67 }
-      "6": { height: 0.67 }
-      "7": { height: 0.67 }
-      "8": { height: 0.67 }
-      "9": { height: 0.67 }
-      "0": { height: 0.67 }
