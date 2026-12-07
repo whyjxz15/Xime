@@ -11,6 +11,7 @@ import com.kingzcheung.xime.settings.KeysConfigHelper
 import com.kingzcheung.xime.util.FileLogger
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
+import com.kingzcheung.xime.util.GithubDownloadAccelerator
 import okhttp3.OkHttpClient
 import okhttp3.Request
 import java.util.concurrent.TimeUnit
@@ -23,6 +24,7 @@ object ModelIndexLoader {
     private const val MODELS_INDEX_PATH = "models/mnn/index.yaml"
 
     private val client = OkHttpClient.Builder()
+        .addInterceptor(GithubDownloadAccelerator)
         .connectTimeout(15, TimeUnit.SECONDS)
         .readTimeout(30, TimeUnit.SECONDS)
         .followRedirects(true)

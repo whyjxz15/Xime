@@ -16,6 +16,7 @@ import kotlinx.coroutines.withContext
 import kotlinx.coroutines.withTimeoutOrNull
 import okhttp3.Call
 import okhttp3.Callback
+import com.kingzcheung.xime.util.GithubDownloadAccelerator
 import okhttp3.OkHttpClient
 import okhttp3.Request
 import okhttp3.Response
@@ -82,6 +83,7 @@ object XimeIndexSource {
     private var mirrors: List<String> = buildMirrors(defaultBaseUrls)
 
     private val client = OkHttpClient.Builder()
+        .addInterceptor(GithubDownloadAccelerator)
         .connectTimeout(15, TimeUnit.SECONDS)
         .readTimeout(20, TimeUnit.SECONDS)
         .followRedirects(true)

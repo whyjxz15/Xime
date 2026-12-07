@@ -22,8 +22,11 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import java.io.File
 import java.io.FileOutputStream
-import java.net.HttpURLConnection
-import java.net.URL
+import com.kingzcheung.xime.util.GithubDownloadAccelerator
+import okhttp3.OkHttpClient
+import okhttp3.Request
+import java.io.IOException
+import java.util.concurrent.TimeUnit
 
 data class SmartPredictionUiState(
     val isEnabled: Boolean = false,
@@ -43,6 +46,11 @@ data class SmartPredictionUiState(
 
 class SmartPredictionSettingsViewModel(application: Application) : AndroidViewModel(application) {
     private val context = application.applicationContext
+    private val downloadClient = OkHttpClient.Builder()
+        .addInterceptor(GithubDownloadAccelerator)
+        .connectTimeout(30, TimeUnit.SECONDS)
+        .readTimeout(120, TimeUnit.SECONDS)
+        .build()
     
     private val _uiState = MutableStateFlow(SmartPredictionUiState(
         isEnabled = SettingsPreferences.isSmartPredictionEnabled(context),
@@ -198,12 +206,14 @@ class SmartPredictionSettingsViewModel(application: Application) : AndroidViewMo
                             else -> "$baseUrl/$fileName"
                         }
                         
-                        val conn = URL(downloadUrl).openConnection() as HttpURLConnection
-                        conn.connectTimeout = 30000
-                        conn.readTimeout = 120000
-                        conn.inputStream.use { input ->
-                            FileOutputStream(targetFile).use { output ->
-                                input.copyTo(output)
+                        val request = Request.Builder().url(downloadUrl).build()
+                        downloadClient.newCall(request).execute().use { response ->
+                            if (!response.isSuccessful) throw IOException("HTTP ${response.code}")
+                            val body = response.body ?: throw IOException("Response body is null")
+                            body.byteStream().use { input ->
+                                FileOutputStream(targetFile).use { output ->
+                                    input.copyTo(output)
+                                }
                             }
                         }
                     }

@@ -31,6 +31,7 @@ import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
+import com.kingzcheung.xime.util.GithubDownloadAccelerator
 import okhttp3.OkHttpClient
 import okhttp3.Request
 import org.apache.commons.compress.archivers.tar.TarArchiveInputStream
@@ -131,6 +132,7 @@ object SchemaManager {
     }
 
     private val downloadClient = OkHttpClient.Builder()
+        .addInterceptor(GithubDownloadAccelerator)
         .connectTimeout(30, TimeUnit.SECONDS)
         .readTimeout(120, TimeUnit.SECONDS)
         .followRedirects(true)
@@ -1385,6 +1387,7 @@ object SchemaManager {
 
             try {
                 val client = OkHttpClient.Builder()
+                    .addInterceptor(GithubDownloadAccelerator)
                     .connectTimeout(30, TimeUnit.SECONDS)
                     .readTimeout(120, TimeUnit.SECONDS)
                     .followRedirects(true)

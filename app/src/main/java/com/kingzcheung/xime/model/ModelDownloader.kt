@@ -9,6 +9,7 @@ import com.kingzcheung.xime.util.FileLogger
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.withContext
+import com.kingzcheung.xime.util.GithubDownloadAccelerator
 import okhttp3.OkHttpClient
 import okhttp3.Request
 import org.apache.commons.compress.archivers.tar.TarArchiveInputStream
@@ -28,6 +29,7 @@ object ModelDownloader {
     private const val MAX_RETRIES = 3
 
     private val client = OkHttpClient.Builder()
+        .addInterceptor(GithubDownloadAccelerator)
         .connectTimeout(CONNECT_TIMEOUT, TimeUnit.SECONDS)
         .readTimeout(READ_TIMEOUT, TimeUnit.SECONDS)
         .followRedirects(true)
