@@ -301,6 +301,7 @@ private fun PanelKeyCell(id: String, env: QwertyRowEnv, modifier: Modifier = Mod
             shadowEnabled = env.shadowEnabled,
             shadowElevation = env.shadowElevation,
             shadowShapeRadius = style.cornerRadius ?: env.shadowShapeRadius,
+            keyHeightMultiplier = binding?.height ?: 1f,
         )
     }
 }

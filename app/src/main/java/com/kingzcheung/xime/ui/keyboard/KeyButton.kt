@@ -273,6 +273,8 @@ fun KeyButton(
     a11yDescription: String? = null,
     /** TalkBack 状态播报（如 Shift 的"大写锁定"） */
     a11yState: String? = null,
+    /** 键高倍率；<1 时按键矮于标准键高（如数字行 0.67），默认 1 = 标准高度 */
+    keyHeightMultiplier: Float = 1f,
 ) {
     var isPressed by remember { mutableStateOf(false) }
     var dragOffsetX by remember { mutableStateOf(0f) }
@@ -335,7 +337,10 @@ fun KeyButton(
     
         Box(
             modifier = modifier
-                .fillMaxHeight()
+                .then(
+                    if (keyHeightMultiplier < 1f) Modifier.height((KeyboardDimensions.KeyHeight * keyHeightMultiplier).dp)
+                    else Modifier.fillMaxHeight()
+                )
                 .fillMaxWidth()
                 .pointerInput(Unit) {
                     detectDragGestures(
