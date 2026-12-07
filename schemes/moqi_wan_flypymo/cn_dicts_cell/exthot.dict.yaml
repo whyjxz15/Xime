@@ -1,0 +1,2091 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# ext 网络热词
+
+---
+name: exthot
+version: "1.0"
+sort: by_weight
+use_preset_vocabulary: true
+...
+阿贝贝	a;ek; bei;kr; bei;kr;	17
+阿黛尔采访	a;ek; dai;rh; er;dx; cai;vm; fang;yf;	0
+阿尔图罗	a;ek; er;dx; tu;kd; luo;sx;	0
+阿拉梅	a;ek; la;fl; mei;mm;	0
+阿米诺斯	a;ek; mi;bm; nuo;yk; si;cj;	0
+阿其那	a;ek; qi;cb; na;ve;	3
+阿散	a;ek; san;cw;	1
+埃安	ai;tu; an;bn;	29
+爱哥的美女	ai;vy; ge;kk; de;bu; mei;yd; nv;va;	0
+艾莲	ai;cx; lian;ci;	8
+爱意随风起	ai;vy; yi;lx; sui;eo; feng;jx; qi;tj;	8
+按背	an;fn; bei;bo;	0
+暗河传	an;oo; he;dk; chuan;rv;	1
+暗区突围	an;oo; qu;kx; tu;bq; wei;kw;	1
+安三胖	an;bn; san;ae; pang;ob;	1
+傲娇美	ao;rw; jiao;nl; mei;yd;	0
+奥司他韦	ao;pd; si;vk; ta;ry; wei;fv;	130
+敖隐	ao;fw; yin;ex;	0
+八宝罗盘	ba;pn; bao;by; luo;sx; pan;vm;	0
+八大局	ba;pn; da;ar; ju;uk;	0
+八方来财	ba;pn; fang;wv; lai;am; cai;bc;	3
+吧唧托	ba;kb; ji;ke; tuo;fq;	1
+八升九	ba;pn; sheng;pc; jiu;pv;	3
+巴太	ba;sl; tai;dd;	1
+霸王茶姬	ba;yo; wang;at; cha;cm; ji;ni;	0
+霸王茶姬口令	ba;yo; wang;at; cha;cm; ji;ni; kou;la; ling;rs;	0
+白利群	bai;po; li;hd; qun;yy;	0
+百炼英雄	bai;ab; lian;hd; ying;cy; xiong;uv;	0
+百乔	bai;ab; qiao;yl;	0
+白人饭	bai;po; ren;pn; fan;uy;	0
+白森	bai;po; sen;mm;	1
+白雾红尘	bai;po; wu;yl; hong;sg; chen;xt;	0
+柏源	bai;mb; yuan;dx;	0
+白云站	bai;po; yun;ag,es; zhan;lv;	0
+半生雪	ban;bf; sheng;pf; xue;ye;	1
+半贴	ban;bf; tie;bv;	5
+搬位	ban;fu; wei;rl;	0
+班味	ban;wl; wei;kw;	1
+半扎	ban;bf; zha;fv;	2
+帮布	bang;fj; bu;uj;	0
+棒打鲜橙	bang;mf; da;fd; xian;yy; cheng;mb;	2
+帮开	bang;fj; kai;ac;	6
+帮我助力一下	bang;fj; wo;ga; zhu;ql; li;vp; yi;aa; xia;ab;	0
+绑一下	bang;se; yi;aa; xia;ab;	2
+绑玉	bang;se; yu;wd;	0
+绑凿	bang;se; zao;yg;	0
+报白	bao;fy; bai;po;	19
+报吃	bao;fy; chi;kv;	0
+包单	bao;bs; dan;bu;	1
+包的呀	bao;bs; de;bu; ya;ky;	0
+爆点金币	bao;hu; dian;vh; jin;rb; bi;pj;	0
+爆肚面	bao;hu; du;ot; mian;ao;	1
+宝怪	bao;by; guai;xt;	0
+包过的	bao;bs; guo;zc; de;bu;	0
+抱盒	bao;fb; he;rm;	4
+暴击卡	bao;ou; ji;fk; ka;ub;	0
+报看	bao;fy; kan;uo;	0
+包口	bao;bs; kou;la;	4
+宝了个贝	bao;by; le;al; ge;rl; bei;kr;	0
+爆米花电影	bao;hu; mi;bm; hua;cb; dian;ov,yv; ying;op;	248
+保姆级	bao;rm; mu;nm; ji;sj;	363
+爆条	bao;hu; tiao;wm;	1
+爆笑了	bao;hu; xiao;vy; le;al;	0
+抱一丝	bao;fb; yi;aa; si;sa;	4
+包赢的	bao;bs; ying;wb; de;bu;	0
+煲珠公	bao;rh; zhu;ww; gong;bs;	0
+宝子们	bao;by; zi;la; men;rm;	292
+背刺我	bei;bo; ci;ud; wo;ga;	0
+贝德美	bei;kr; de;rx; mei;yd;	0
+北队	bei;lb; dui;er;	1
+贝洛伯格	bei;kr; luo;dk; bo;rb; ge;mk;	0
+备赛	bei;wt; sai;bb;	151
+悲伤剧情	bei;fx; shang;rl; ju;ud; qing;xo;	0
+北夜	bei;lb; ye;ww;	0
+贝易	bei;kr; yi;ow;	1
+备战席	bei;wt; zhan;vg; xi;gj;	1
+背着善宰跑	bei;bo; zhe;yo; shan;yk; zai;bx; pao;zb;	0
+笨宝宝	ben;vb; bao;by; bao;by;	0
+笨蛋宝宝	ben;vb; dan;zi; bao;by; bao;by;	0
+本甲	ben;ma; jia;ol,tl;	2
+本来上班就烦	ben;ma; lai;am; shang;ba; ban;wl; jiu;wy; fan;hy;	0
+笨萝卜	ben;vb; luo;cx; bo;ld;	1
+蚌埠住	beng;if; bu;tu; zhu;rv;	10
+蚌埠住了	beng;if; bu;tu; zhu;rv; le;al;	82
+崩铁	beng;uo; tie;jf;	9
+毕津浩	bi;bu; jin;dy; hao;dk;	1
+避雷了	bi;zx; lei;yt; le;al;	0
+笔面	bi;vm; mian;ao;	32
+必鲨一击	bi;xp; sha;dy; yi;aa; ji;fk;	0
+碧血营	bi;wu; xue;pm; ying;ck;	0
+变换卡	bian;wy; huan;fr; ka;ub;	0
+边佑锡	bian;zl; you;rk; xi;jw;	0
+边狱巴士	bian;zl; yu;qq; ba;sl; shi;ua;	0
+标准糖	biao;mu; zhun;dv; tang;mk;	0
+别尬黑	bie;kd; ga;yj; hei;lh;	18
+别太离谱	bie;kd; tai;dd; li;wn; pu;yo;	18
+冰萃	bing;du; cui;cu;	11
+冰豆花	bing;du; dou;ab; hua;cb;	3
+饼干人	bing;uk; gan;au; ren;pn;	0
+冰冷心事	bing;du; leng;ds; xin;dd; shi;gy;	0
+播播间	bo;ft; bo;ft; jian;mo;	0
+波刚	bo;dp; gang;kd;	6
+薄荷奶绿	bo;cc; he;ck; nai;nn; lv;su;	1
+波加查	bo;dp; jia;lk; cha;md;	0
+勃肯鞋	bo;ul; ken;vo; xie;gt;	1
+博纳财报	bo;uc; na;sn; cai;bc; bao;fy;	0
+波提欧	bo;dp; ti;fz; ou;qq;	0
+伯远	bo;rb; yuan;zy;	58
+不暧昧	bu;ab; ai;oy; mei;ow;	6
+布班迪	bu;uj; ban;wl; di;zy;	0
+不报价	bu;ab; bao;fy; jia;rj;	0
+不踩坑	bu;ab; cai;zc; keng;tj;	106
+不吃谷	bu;ab; chi;kv; gu;bk;	1
+不鸡丢	bu;ab; ji;yn; diu;pq;	0
+不交社保	bu;ab; jiao;wf; she;pt; bao;rm;	71
+不离职	bu;ab; li;wn; zhi;ev;	0
+不内耗	bu;ab; nei;kr; hao;lm;	10
+不泡茶	bu;ab; pao;db; cha;cm;	0
+不如短痛	bu;ab; ru;nk; duan;ub; tong;by;	1
+不设防禁区	bu;ab; she;yu; fang;ef; jin;mu; qu;kx;	0
+不社恐	bu;ab; she;pt; kong;gx;	20
+不是老弟	bu;ab; shi;oz; lao;lb; di;bd;	0
+不嘻嘻	bu;ab; xi;kk; xi;kk;	0
+不学的	bu;ab; xue;xz; de;bu;	0
+不要内耗	bu;ab; yao;xn; nei;kr; hao;lm;	7
+不允洗	bu;ab; yun;se; xi;de;	0
+不置换	bu;ab; zhi;sq; huan;fr;	0
+菜就多练	cai;cc; jiu;wy; duo;xx; lian;sd;	10
+裁判报告	cai;gy; pan;bd; bao;fy; gao;nk;	24
+财务造假	cai;bc; wu;wl; zao;zk; jia;ry;	348
+菜鱼	cai;cc; yu;da;	3
+藏海	cang;ci; hai;dm;	11
+苍角	cang;cv; jiao;dy;	4
+玱玹	cang;wv; xuan;wx;	0
+曹髦	cao;co; mao;em;	188
+草神	cao;cu; shen;pu;	39
+曾三仙	ceng;bo; san;ae; xian;ru;	0
+曾婉之	ceng;bo; wan;nv; zhi;dn;	0
+茶杯狐	cha;cm; bei;mb; hu;qg;	2
+茶粹	cha;cm; cui;mu;	0
+查的严	cha;md; de;bu; yan;ai;	44
+差分宇宙	cha;yg; fen;bd; yu;by; zhou;by;	0
+茶话弄	cha;cm; hua;yu; nong;wc;	0
+插混	cha;fj; hun;db;	292
+茶理宜世	cha;cm; li;wl; yi;bq; shi;cv;	1
+查头盔	cha;md; tou;dd; kui;um;	0
+拆袋	chai;fi; dai;ry;	13
+拆卡	chai;fi; ka;ub;	5
+铲不铲	chan;ji; bu;ab; chan;ji;	1
+铲一把	chan;ji; yi;aa; ba;fb;	0
+畅吃	chang;up; chi;kv;	19
+场观	chang;tp; guan;yj;	13
+长离	chang;pn; li;wn;	4
+畅跑	chang;up; pao;zb;	25
+长相思断更	chang;pn; xiang;mo; si;tx; duan;vj; geng;an;	0
+超击破	chao;tk; ji;fk; po;up;	0
+超龄老木	chao;tk; ling;vs; lao;lb; mu;ur;	0
+超然楼	chao;tk; ran;xh; lou;mn;	1
+超声炮	chao;tk; sheng;tu; pao;hb;	103
+超世界	chao;tk; shi;cv; jie;tj;	0
+超天酱	chao;tk; tian;ad; jiang;ly;	17
+超雄银渐层	chao;tk; xiong;uv; yin;jg; jian;dj; ceng;uy;	0
+超休	chao;tk; xiu;rm;	0
+车币	che;au; bi;pj;	0
+彻底疯狂	che;rd; di;gu; feng;bf; kuang;qw;	44
+尘白	chen;xt; bai;po;	0
+尘白禁区	chen;xt; bai;po; jin;mu; qu;kx;	0
+尘歌壶	chen;xt; ge;kq; hu;ty;	13
+陈浚铭	chen;ed; jun;dw; ming;jk;	0
+陈少熙	chen;ed; shao;xp; xi;ih;	0
+陈奕恒	chen;ed; yi;wd; heng;xd;	0
+陈院	chen;ed; yuan;ey;	0
+陈泽抽奖	chen;ed; ze;df; chou;fy; jiang;ld;	0
+成分复杂	cheng;wv; fen;bd; fu;pw; za;jm;	0
+橙戒	cheng;mb; jie;gc;	6
+乘区	cheng;qr; qu;kx;	1
+澄闪	cheng;db; shan;mr;	5
+诚实一口	cheng;yi; shi;bd; yi;aa; kou;la;	0
+城市捉迷藏	cheng;ti; shi;wj; zhuo;fz; mi;zm; cang;ci;	0
+程霜	cheng;hw; shuang;yo;	1
+成毅工作室	cheng;wv; yi;lu; gong;aa; zuo;rv; shi;bt;	0
+吃谷	chi;kv; gu;bk;	5
+吃哪家	chi;kv; na;ke; jia;bu;	11
+赤水丰隆	chi;tb; shui;ln; feng;sl,af,al; long;eu;	0
+仇白	chou;rj; bai;po;	0
+楚阿梅尼	chu;mz; a;ek; mei;mm; ni;ub;	13
+出成绩啦	chu;uu; cheng;wv; ji;sb; la;kl;	9
+出金了	chu;uu; jin;rb; le;al;	5
+厨力	chu;ic; li;vp;	83
+出完分	chu;uu; wan;by; fen;bd;	4
+川麻	chuan;pl; ma;gm;	12
+创威	chuang;rd; wei;wn;	0
+创造吧	chuang;rd; zao;zk; ba;kb;	0
+创作官	chuang;rd; zuo;rv; guan;bl;	0
+唇泥	chun;ik; ni;db;	0
+词典笔	ci;yk; dian;qb; bi;vm;	432
+次抛	ci;dq; pao;fl;	10
+雌小鬼	ci;vv; xiao;lb; gui;ps;	1
+凑套	cou;dt; tao;dg;	3
+脆升升	cui;ov; sheng;pc; sheng;pc;	2
+崔十八	cui;uv; shi;al; ba;pn;	0
+存不住钱	cun;uz; bu;ab; zhu;rv; qian;jj;	25
+村超	cun;mc; chao;tk;	0
+存护	cun;uz; hu;fh;	0
+错位开播	cuo;jo; wei;rl; kai;ac; bo;ft;	0
+大宝箱	da;ar; bao;by; xiang;vo;	4
+大差不大	da;ar; cha;yg; bu;ab; da;ar;	5
+大馋丫头	da;ar; chan;ud; ya;bl; tou;dd;	0
+大单元	da;ar; dan;bu; yuan;aw;	0
+打断施法	da;fd; duan;vj; shi;fy; fa;dq;	14
+打歌卡	da;fd; ge;kq; ka;ub;	0
+大骨架	da;ar; gu;go; jia;lm;	26
+大国标	da;ar; guo;ky; biao;mu;	0
+大口茶	da;ar; kou;la; cha;cm;	0
+打螺丝	da;fd; luo;ix; si;sa;	111
+大马丁	da;ar; ma;va; ding;al;	25
+大梦归离	da;ar; meng;mx; gui;le; li;wn;	0
+哒咩	da;kd; mie;ky;	12
+达咩	da;zd; mie;ky;	45
+大傻春	da;ar; sha;rw; chun;io;	25
+大顺大财大吉祥	da;ar; shun;iy; da;ar; cai;bc; da;ar; ji;tk; xiang;py;	0
+打瓦	da;fd; wa;ad;	2
+大王姬	da;ar; wang;at; ji;ni;	0
+达线	da;zd; xian;sj;	36
+打压式	da;fd; ya;id; shi;yg;	8
+大油边	da;ar; you;dy; bian;zl;	0
+大于五个字	da;ar; yu;au; wu;aw; ge;rl; zi;bz;	0
+打直球	da;fd; zhi;uq; qiu;wq;	15
+带编	dai;cj; bian;sc;	27
+代播	dai;ry; bo;ft;	4
+代吃	dai;ry; chi;kv;	0
+代号鸢	dai;ry; hao;kk; yuan;yn;	0
+代喝	dai;ry; he;kr;	18
+蛋不肉	dan;zi; bu;ab; rou;nr;	0
+弹反	dan;gu; fan;iy;	174
+丹夫	dan;kd; fu;er;	5
+单挂	dan;bu; gua;ft;	28
+丹恒	dan;kd; heng;xd;	0
+丹瑾	dan;kd; jin;ww;	0
+单领	dan;bu; ling;ry;	3
+淡人	dan;dh; ren;pn;	5
+单依纯	dan;bu; yi;ry; chun;st;	45
+单珠	dan;bu; zhu;ww;	1
+挡风被	dang;fe; feng;jx; bei;pp;	4
+党纪学习教育	dang;xx; ji;sj; xue;xz; xi;vd; jiao;lw; yu;wo;	0
+到仓	dao;gd; cang;rv;	0
+导弹维修	dao;sc; dan;gu; wei;sv; xiu;rp;	0
+刀刀烈火	dao;vp; dao;vp; lie;dh; huo;br,rb;	14
+到的早	dao;gd; de;bu; zao;ou;	8
+刀房	dao;vp; fang;hf;	0
+稻妻	dao;hj; qi;un;	177
+道心破碎	dao;zz; xin;dd; po;up; sui;uu;	2
+倒余额	dao;rd; yu;rm; e;by;	6
+刀宗	dao;vp; zong;bu;	6
+得闲谨制	de;rc; xian;mm; jin;yw; zhi;nd;	0
+德训鞋	de;rx; xun;yi; xie;gt;	48
+德佑	de;rx; you;rk;	12
+登记的	deng;bb; ji;yj; de;bu;	0
+登陆计划	deng;bb; lu;ej; ji;yu; hua;gd;	2
+登录日	deng;bb; lu;eu; ri;ka;	0
+登陆日	deng;bb; lu;ej; ri;ka;	0
+等你的回答	deng;vc; ni;rx; de;bu; hui;kk; da;vk;	0
+邓为	deng;ye; wei;ld;	0
+邓为提灯剧照	deng;ye; wei;ld; ti;fz; deng;hd; ju;ud; zhao;oh;	0
+迪丽热巴活动	di;zy; li;ad; re;fh; ba;sl; huo;du; dong;yl;	0
+地铁逃生	di;ty; tie;jf; tao;zv; sheng;pf;	0
+低消	di;ru; xiao;do;	31
+第一后裔	di;vd; yi;aa; hou;ik; yi;yk;	0
+地栽	di;ty; zai;gm;	84
+电队	dian;ov,yv; dui;er;	0
+淀粉肠	dian;dz; fen;mf; chang;op;	7
+巅峰极速	dian;uy; feng;uf; ji;mj,mn; su;zu;	0
+癫公	dian;by; gong;bs;	0
+颠公	dian;uy; gong;bs;	0
+店管家	dian;gv; guan;vl; jia;bu;	0
+颠锅	dian;uy; guo;jn;	105
+电幻	dian;ov,yv; huan;yv;	1
+癫火	dian;by; huo;br,rb;	75
+点淘	dian;vh; tao;df;	23
+电助力	dian;ov,yv; zhu;ql; li;vp;	13
+电自	dian;ov,yv; zi;po;	9
+电子医保	dian;ov,yv; zi;la; yi;ku; bao;rm;	1
+电子专	dian;ov,yv; zi;la; zhuan;ts;	2
+掉称	diao;fu; cheng;hx;	11
+吊图	diao;kj; tu;kd;	6
+吊五	diao;kj; wu;aw;	0
+钓鱼佬	diao;ju; yu;da; lao;rl;	51
+叠戴	die;yq; dai;gg;	15
+叠满了	die;yq; man;dl; le;al;	33
+爹咪	die;fx; mi;km;	0
+喋血复仇	die;km; xue;pm; fu;pw; chou;rj;	16
+定轨	ding;bz; gui;ij;	21
+顶级理解	ding;dy; ji;sj; li;wl; jie;dn;	0
+定缺	ding;bz; que;fg;	0
+定向士官	ding;bz; xiang;pk; shi;ua; guan;bl;	0
+东安湖	dong;ax; an;bn; hu;do;	14
+董奉	dong;cv; feng;if;	0
+东更道	dong;ax; geng;an; dao;zz;	2
+冬瓜刺客	dong;wd; gua;in,vd; ci;ud; ke;bk;	0
+东梯	dong;ax; ti;md;	0
+动物奶	dong;yl; wu;nw; nai;nn;	13
+抖币	dou;fd; bi;pj;	15
+抖店	dou;fd; dian;gv;	81
+斗魂竞技场	dou;ud; hun;yg; jing;lx; ji;fv; chang;tp;	0
+豆橛子	dou;ab; jue;mq; zi;la;	0
+都取了	dou;le; qu;ey; le;al;	0
+豆沙了	dou;ab; sha;du; le;al;	0
+肚包肉	du;ot; bao;bs; rou;nr;	2
+独户	du;qi; hu;du;	10
+度华年	du;gy; hua;ru; nian;pf;	0
+度年华	du;gy; nian;pf; hua;ru;	0
+杜预	du;mt; yu;yy;	173
+渡月	du;dy; yue;ke;	2
+独珍	du;qi; zhen;wp;	3
+断金戈	duan;vj; jin;rb; ge;yp;	0
+断卡	duan;vj; ka;ub;	5
+锻造石	duan;ju; zao;zk; shi;ak;	38
+对不己	dui;yc; bu;ab; ji;kv;	0
+对伐	dui;yc; fa;rg;	31
+怼友	dui;yx; you;uy;	0
+盾戳	dun;io; chuo;xg;	2
+吨吨桶	dun;kt; dun;kt; tong;my;	9
+钝感	dun;jt; gan;wx;	81
+多栋	duo;xx; dong;md;	19
+夺夺粉	duo;dc; duo;dc; fen;mf;	0
+多多买菜	duo;xx; duo;xx; mai;ad; cai;cc;	98
+朵莉亚	duo;jm; li;cd; ya;ay;	0
+多冒昧	duo;xx; mao;oo; mei;ow;	0
+多益	duo;xx; yi;bm;	137
+恩巴洛	en;yx; ba;sl; luo;dk;	0
+嗯啾嘟	en;kx; jiu;kh; du;ke;	0
+尔滨	er;dx; bin;db;	7
+二搭	er;aa; da;fk;	10
+二宫格	er;aa; gong;bk; ge;mk;	0
+二金	er;aa; jin;rb;	46
+二命	er;aa; ming;re;	13
+二十届	er;aa; shi;al; jie;uy;	0
+二趟	er;aa; tang;tk;	3
+二箱	er;aa; xiang;vo;	12
+二游	er;aa; you;dz;	85
+发发	fa;fy; fa;fy;	431
+发缝	fa;fy; feng;sf;	28
+珐露珊	fa;wq; lu;yk; shan;wc;	2
+发卖	fa;fy; mai;ud;	47
+发小红书	fa;fy; xiao;lb; hong;sg; shu;vd;	11
+范琦	fan;cv; qi;wk;	1
+凡希亚	fan;jd; xi;xj; ya;ay;	0
+泛用	fan;df; yong;kf,ol;	150
+烦炸	fan;hy; zha;hv;	1
+放菜鸟	fang;fw; cai;cc; niao;na;	1
+防风邶	fang;ef; feng;jx; bei;be;	0
+防风铃	fang;ef; feng;jx; ling;js;	0
+放门口就行	fang;fw; men;dv; kou;la; jiu;wy; xing;rd;	3
+仿赛	fang;rf; sai;bb;	42
+方协文	fang;wv; xie;ub; wen;wx;	0
+放心借	fang;fw; xin;dd; jie;ro;	1
+方圆脸	fang;wv; yuan;kb; lian;oq;	4
+放纵餐	fang;fw; zong;sr; can;dg;	5
+放纵日	fang;fw; zong;sr; ri;ka;	10
+肥鹅	fei;ob; e;wn;	10
+非凡大师	fei;ls; fan;jd; da;ar; shi;lj;	0
+非柜面	fei;ls; gui;mj; mian;ao;	41
+飞机大厨	fei;vd; ji;mj; da;ar; chu;ic;	0
+飞拉达	fei;vd; la;fl; da;zd;	8
+菲伦	fei;cf; lun;rl;	6
+菲米尼	fei;cf; mi;bm; ni;ub;	0
+肥妻	fei;ob; qi;un;	0
+废土风	fei;gy; tu;ua; feng;jx;	13
+飞霄	fei;vd; xiao;yo;	0
+粉荔枝	fen;mf; li;cl; zhi;mv;	1
+分奶夺嫡	fen;bd; nai;nn; duo;dc; di;ng;	0
+粉牛	fen;mf; niu;pu;	0
+粉丝灯牌	fen;mf; si;sa; deng;hd; pai;pu;	2
+纷玩岛	fen;sf; wan;wy; dao;nu;	0
+氛围感	fen;qf; wei;kw; gan;wx;	0
+风吹半夏	feng;jx; chui;kq; ban;bf; xia;bw;	26
+凤凰蛋	feng;jy; huang;jw; dan;zi;	13
+封神番外篇	feng;tc; shen;pu; fan;ct; wai;xb; pian;vc;	0
+风套	feng;jx; tao;dg;	0
+风系	feng;jx; xi;px;	37
+封训	feng;tc; xun;yi;	1
+馥碧诗	fu;hw; bi;wu; shi;yc;	0
+福灯	fu;pt; deng;hd;	0
+福登	fu;pt; deng;bb;	76
+负负	fu;db; fu;db;	10
+伏黑	fu;rq; hei;lh;	6
+傅家明	fu;rc; jia;bu; ming;oo;	0
+芙莉莲	fu;cf; li;cd; lian;ci;	49
+辅瞄	fu;if; miao;ot;	1
+芙宁娜	fu;cf; ning;bd; na;ne;	0
+傅融	fu;rc; rong;gi;	0
+福瑞控	fu;pt; rui;we; kong;fg;	2
+赴山海	fu;tb; shan;kl; hai;dm;	0
+辐射板	fu;it; she;uc; ban;my;	2
+副套	fu;ad; tao;dg;	0
+福团	fu;pt; tuan;kc;	0
+符玄	fu;vc; xuan;wy;	0
+嘎嘎好吃	ga;kg; ga;kg; hao;nz; chi;kv;	3
+嘎嘎好看	ga;kg; ga;kg; hao;nz; kan;uo;	1
+嘎嘎热	ga;kg; ga;kg; re;fh;	0
+嘎嘎瘦	ga;kg; ga;kg; shou;by;	0
+嘎嘎帅	ga;kg; ga;kg; shuai;lj;	1
+盖可	gai;ym; ke;dk;	0
+干包	gan;au; bao;bs;	0
+干饭啦	gan;au; fan;uy; la;kl;	2
+干饭去	gan;au; fan;uy; qu;ts;	1
+肝活	gan;og; huo;du;	2
+甘棠驿怪谈	gan;ca; tang;xm; yi;mf; guai;xt; tan;yh;	0
+刚洗漱好	gang;kd; xi;de; shu;dq; hao;nz;	0
+港中深	gang;ds; zhong;kl; shen;dm;	538
+告别诗	gao;nk; bie;kd; shi;yc;	2
+高端购物	gao;wk; duan;le; gou;bg; wu;nw;	1
+高颅顶	gao;wk; lu;by; ding;dy;	18
+糕手	gao;mh; shou;pf;	0
+高消	gao;wk; xiao;do;	7
+高压监狱	gao;wk; ya;id; jian;lm; yu;qq;	0
+歌查德	ge;kq; cha;md; de;rx;	0
+各号	ge;wk; hao;kk;	0
+格拉默	ge;mk; la;fl; mo;lq;	15
+格莉丝	ge;mk; li;cd; si;sa;	0
+个人池	ge;rl; ren;pn; chi;dy;	0
+格瑞维亚	ge;mk; rui;we; wei;sv; ya;ay;	0
+歌手出场顺序	ge;kq; shou;pf; chu;uu; chang;tp; shun;iy; xu;gy;	0
+歌手突围赛	ge;kq; shou;pf; tu;bq; wei;kw; sai;bb;	1
+歌手直播	ge;kq; shou;pf; zhi;uq; bo;ft;	5
+戈娅	ge;yp; ya;ny;	5
+哥远	ge;kk; yuan;zy;	0
+给个皮肤	gei;sk; ge;rl; pi;py; fu;of;	1
+给您添麻烦了	gei;sk; nin;rx; tian;dx; ma;gm; fan;hy; le;al;	21
+根本花不完	gen;mg; ben;ma; hua;cb; bu;ab; wan;by;	5
+根本睡不醒	gen;mg; ben;ma; shui;ot; bu;ab; xing;yu;	0
+跟播	gen;zg; bo;ft;	3
+跟练	gen;zg; lian;sd;	226
+根蔓	gen;mg; man;cy;	0
+梗图	geng;mg; tu;kd;	50
+梗指南	geng;mg; zhi;fo; nan;ug;	1
+拱出去	gong;fg; chu;uu; qu;ts;	7
+公共地图	gong;bs; gong;cb; di;ty; tu;kd;	4
+工学云	gong;aa; xue;xz; yun;ag,es;	0
+工业油	gong;aa; ye;la; you;dy;	2
+公钟	gong;bs; zhong;jv;	4
+沟槽的	gou;dg; cao;mo; de;bu;	0
+狗狗祟祟	gou;qj; gou;qj; sui;iu; sui;iu;	5
+狗卷	gou;qj; juan;jv;	2
+狗卡	gou;qj; ka;ub;	102
+够上	gou;jx; shang;ba;	0
+勾石	gou;bs; shi;ak;	0
+钩索	gou;jg; suo;ux;	23
+狗阵	gou;qj; zhen;ei;	0
+孤雏	gu;zg; chu;dv;	17
+谷店	gu;bk; dian;gv;	0
+孤独摇滚	gu;zg; du;qi; yao;ff; gun;dg;	97
+咕卡	gu;kg; ka;ub;	0
+固卡	gu;kg; ka;ub;	1
+固配	gu;kg; pei;yj;	0
+顾清寒	gu;iy; qing;do; han;bd;	0
+顾时夜	gu;iy; shi;oc; ye;ww;	0
+古相思曲	gu;uk; xiang;mo; si;tx; qu;kc;	0
+孤战迷城	gu;zg; zhan;vg; mi;zm; cheng;ti;	0
+孤爪研磨	gu;zg; zhao;in; yan;uk; mo;gu;	3
+谷子店	gu;bk; zi;la; dian;gv;	0
+挂链接	gua;ft; lian;ji; jie;fn;	31
+怪好嘞	guai;xt; hao;nz; lei;kl;	0
+拐求	guai;fl; qiu;au,ad;	1
+掼蛋	guan;fb; dan;zi;	11
+官谷	guan;bl; gu;bk;	4
+莞莞类卿	guan;cy; guan;cy; lei;md; qing;pg;	13
+关关难过关关过	guan;bt; guan;bt; nan;yv; guo;zc; guan;bt; guan;bt; guo;zc;	26
+观影团	guan;yj; ying;op; tuan;kc;	22
+光夜	guang;xe; ye;ww;	8
+广子	guang;di; zi;la;	15
+桂哥	gui;mt; ge;kk;	0
+闺闺	gui;mt; gui;mt;	0
+硅基	gui;ut; ji;ct;	110
+鬼狙	gui;ps; ju;qq;	0
+贵女杀青	gui;vb; nv;va; sha;xm; qing;fo;	0
+桂瑞	gui;mt; rui;we;	1
+贵十	gui;vb; shi;al;	0
+过保了	guo;zc; bao;rm; le;al;	33
+国谷	guo;ky; gu;bk;	3
+国国	guo;ky; guo;ky;	10
+过加成	guo;zc; jia;lk; cheng;wv;	0
+果立方	guo;tm; li;wb; fang;wv;	0
+果型	guo;tm; xing;kt;	20
+国乙	guo;ky; yi;vv;	22
+郭有才	guo;we; you;uo; cai;up;	0
+果真吗	guo;tm; zhen;ub; ma;km;	1
+果子熟了	guo;tm; zi;la; shu;wh; le;al;	4
+哈雷特	ha;kk; lei;yt; te;nc;	0
+哈圈	ha;kk; quan;kv;	4
+哈西娜	ha;kk; xi;ak,wk; na;ne;	0
+海岱楼	hai;dm; dai;ru; lou;mn;	0
+嗨放派	hai;km; fang;fw; pai;dy;	0
+海公牛	hai;dm; gong;bs; niu;pu;	0
+海关战线	hai;dm; guan;bt; zhan;vg; xian;sj;	0
+还卷	hai;zb; juan;jv;	0
+海来阿木	hai;dm; lai;am; a;ek; mu;ur;	2
+还是会想你	hai;zb; shi;oz; hui;ry; xiang;mx; ni;rx;	3
+海嗣	hai;dm; si;kk;	5
+海棠角	hai;dm; tang;xm; jiao;dy;	3
+海天雄鹰	hai;dm; tian;ad; xiong;uv; ying;gn;	0
+汗流浃背了	han;dg; liu;di; jia;dj; bei;bo; le;al;	0
+旱死了	han;og; si;db; le;al;	5
+韩廷	han;uw; ting;zw;	24
+韩维辰	han;uw; wei;sv; chen;iy;	0
+含运	han;rk; yun;zy;	0
+杭盖替身	hang;mj; gai;ym; ti;fo; shen;zc;	0
+好货节	hao;nz; huo;rb; jie;ce;	0
+好看爱看	hao;nz; kan;uo; ai;vy; kan;uo;	0
+薅了	hao;cc; le;al;	0
+好逆天	hao;nz; ni;zn; tian;ad;	0
+薅起来	hao;cc; qi;tj; lai;am;	23
+好社死	hao;nz; she;pt; si;db;	1
+好素	hao;nz; su;fx;	1
+好特卖	hao;nz; te;nc; mai;ud;	19
+好下头	hao;nz; xia;ab; tou;dd;	1
+好想来	hao;nz; xiang;mx; lai;am;	0
+好小众	hao;nz; xiao;lb; zhong;rr;	0
+好腥	hao;nz; xing;ou;	1
+好有实力	hao;nz; you;uo; shi;bd; li;vp;	0
+皓月从来多古意	hao;bk; yue;ke; cong;rr; lai;am; duo;xx; gu;uk; yi;lx;	0
+好炸裂	hao;nz; zha;hv; lie;dy;	0
+好抓马	hao;nz; zhua;fv; ma;va;	1
+河北彩花	he;dk; bei;lb; cai;cp; hua;cb;	1
+何浩楠	he;rk; hao;dk; nan;mg;	0
+和和	he;hk; he;hk;	0
+禾伙人	he;pm; huo;rh; ren;pn;	0
+禾念	he;pm; nian;rx;	47
+和平小店	he;hk; ping;au; xiao;lb; dian;gv;	0
+河头老街	he;dk; tou;dd; lao;lb; jie;rt;	0
+合养	he;rk; yang;yl;	2
+合养精灵	he;rk; yang;yl; jing;mo; ling;eh;	0
+河野华	he;dk; ye;ly; hua;ru;	1
+合作码	he;rk; zuo;rv; ma;um;	0
+黑金帮	hei;lh; jin;rb; bang;fj;	0
+黑尾	hei;lh; wei;um;	28
+黑乌龙	hei;lh; wu;pa; long;yp;	2
+黑夜告白	hei;lh; ye;ww; gao;nk; bai;po;	0
+很出片	hen;rg; chu;uu; pian;pv;	7
+很卷	hen;rg; juan;jv;	147
+很难评	hen;rg; nan;yv; ping;yp;	2
+很难评价	hen;rg; nan;yv; ping;yp; jia;rj;	0
+很炸裂	hen;rg; zha;hv; lie;dy;	14
+红底照	hong;sg; di;gu; zhao;oh;	0
+弘凡	hong;gs; fan;jd;	0
+鸿福	hong;dn; fu;pt;	13
+红梅杏	hong;sg; mei;mm; xing;mk;	0
+弘石	hong;gs; shi;ak;	1
+红毯先生	hong;sg; tan;mh; xian;ne; sheng;pf;	0
+红温	hong;sg; wen;dm;	2
+红温了	hong;sg; wen;dm; le;al;	1
+红夜	hong;sg; ye;ww;	3
+候补了	hou;ru; bu;pb; le;al;	0
+厚礼蟹	hou;iz; li;pv; xie;di;	3
+厚米	hou;iz; mi;bm;	5
+厚乳	hou;iz; ru;vv;	30
+互互	hu;ah; hu;ah;	0
+胡塞	hu;go; sai;bt;	16
+互赏	hu;ah; shang;xb;	1
+沪上阿姨	hu;dh; shang;ba; a;ek; yi;ny;	10
+滑蛋饭	hua;do; dan;zi; fan;uy;	3
+花合斗	hua;cb; he;rk; dou;ud;	0
+化气	hua;rb; qi;pv;	28
+花小龙	hua;cb; xiao;lb; long;yp;	0
+画之灵	hua;at; zhi;dn; ling;eh;	0
+坏杀手	huai;tb; sha;xm; shou;pf;	0
+换乘了	huan;fr; cheng;qr; le;al;	0
+幻兽帕鲁	huan;yv; shou;bk; pa;jb; lu;yo;	0
+换帅	huan;fr; shuai;lj;	223
+幻塔	huan;yv; ta;tk;	146
+幻星	huan;yv; xing;ou;	3
+环氧彩砂	huan;wb; yang;qy; cai;cp; sha;uu;	6
+缓一天	huan;sy; yi;aa; tian;ad;	3
+欢迎来到我身边	huan;yq; ying;ze; lai;am; dao;gd; wo;ga; shen;zc; bian;zl;	0
+欢迎普京	huan;yq; ying;ze; pu;bo; jing;wx;	0
+黄版	huang;cb; ban;py;	28
+皇帝驾到	huang;bw; di;wj; jia;lm; dao;gd;	0
+黄荷娜	huang;cb; he;ck; na;ne;	0
+黄金微针	huang;cb; jin;rb; wei;rj; zhen;ju;	5
+黄朔	huang;cb; shuo;no;	0
+黄宣	huang;cb; xuan;bd;	12
+黄宣秒了	huang;cb; xuan;bd; miao;hu; le;al;	0
+黄亦玫	huang;cb; yi;wb; mei;ww;	0
+黄油小熊	huang;cb; you;dy; xiao;lb; xiong;sh;	0
+汇报的	hui;dk; bao;fy; de;bu;	0
+会出手	hui;ry; chu;uu; shou;pf;	0
+回款了	hui;kk; kuan;tq; le;al;	0
+回流票	hui;kk; liu;di; piao;xu;	2
+惠闽宝	hui;ix; min;mi; bao;by;	0
+回森	hui;kk; sen;mm;	0
+绘想游迹	hui;sy; xiang;mx; you;dz; ji;zb;	0
+会谢	hui;ry; xie;yc;	1
+回诊	hui;kk; zhen;yp;	13
+混池	hun;db; chi;dy;	2
+魂类	hun;yg; lei;md;	31
+魂三	hun;yg; san;ae;	47
+活爹	huo;du; die;fx;	1
+藿藿	huo;cv; huo;cv;	0
+祸津神	huo;pn; jin;dy; shen;pu;	9
+火炬八街	huo;br,rb; ju;hj; ba;pn; jie;rt;	0
+霍希	huo;yv; xi;xj;	3
+活侠传	huo;du; xia;rj; chuan;rv;	0
+鸡哔你	ji;yn; bi;ku; ni;rx;	0
+极恶老大	ji;mj,mn; e;yx; lao;lb; da;ar;	0
+技攻	ji;fv; gong;gw;	0
+极核	ji;mj,mn; he;mr;	12
+极狐	ji;mj,mn; hu;qg;	41
+几加几	ji;pv; jia;lk; ji;pv;	3
+集卡社	ji;rm; ka;ub; she;pt;	0
+极氪	ji;mj,mn; ke;qx;	267
+几命	ji;pv; ming;re;	1
+济南车	ji;dq; nan;ug; che;au;	0
+基尼奇	ji;ct; ni;ub; qi;dk;	0
+击破队	ji;fk; po;up; dui;er;	0
+击破特攻	ji;fk; po;up; te;nc; gong;gw;	0
+机器人之梦	ji;mj; qi;kk; ren;pn; zhi;dn; meng;mx;	0
+积食了	ji;hv; shi;rg; le;al;	2
+集帅	ji;rm; shuai;lj;	0
+急推	ji;dx; tui;fv;	3
+极限闪避	ji;mj,mn; xian;eg; shan;mr; bi;zx;	5
+姬小满	ji;ni; xiao;lb; man;dl;	0
+机械动力	ji;mj; xie;mc; dong;yl; li;vp;	15
+纪星	ji;sj; xing;ou;	1
+忌炎	ji;jx; yan;hh;	0
+吉伊	ji;tk; yi;ry,rp;	1
+吉伊卡哇	ji;tk; yi;ry,rp; ka;ub; wa;kt;	0
+季莹莹	ji;hz; ying;cy; ying;cy;	1
+极禹	ji;mj,mn; yu;pd;	23
+鸡爪流	ji;yn; zhua;in; liu;di;	0
+夹包哥	jia;ar; bao;bs; ge;kk;	0
+佳代子	jia;rt; dai;ry; zi;la;	0
+加菲猫家族	jia;lk; fei;cf; mao;qt; jia;bu; zu;fu;	0
+佳和城	jia;rt; he;hk; cheng;ti;	0
+加金币	jia;lk; jin;rb; bi;pj;	9
+甲卷	jia;ol,tl; juan;jv;	25
+加拉赫	jia;lk; la;fl; he;ii;	0
+假努力	jia;ry; nu;nl; li;vp;	0
+假千金	jia;ry; qian;pu; jin;rb;	12
+嘉然	jia;tk; ran;xh;	181
+捡金币	jian;fq; jin;rb; bi;pj;	4
+健康作业本	jian;ry; kang;gl; zuo;rv; ye;la; ben;ma;	0
+剑梦	jian;qd,rd; meng;mx;	0
+健敏思	jian;ry; min;pw; si;tx;	0
+剪秋	jian;bd,db; qiu;hh;	46
+碱水面包	jian;uk; shui;ln; mian;ao; bao;bs;	20
+鉴心	jian;lj; xin;dd;	1
+菅原	jian;cl; yuan;ix;	24
+菅原孝支	jian;cl; yuan;ix; xiao;lz; zhi;uy;	9
+酱醋茶	jiang;ly; cu;yo; cha;cm;	11
+降的	jiang;ef; de;bu;	0
+讲故事大赛	jiang;yj; gu;gw; shi;gy; da;ar; sai;bb;	0
+江恪	jiang;dg; ke;xk;	0
+姜梨	jiang;yn; li;hm;	1
+江南韵	jiang;dg; nan;ug; yun;ly;	1
+江心白	jiang;dg; xin;dd; bai;po;	0
+姜爷爷	jiang;yn; ye;fe; ye;fe;	8
+交付中心	jiao;wf; fu;rc; zhong;kl; xin;dd;	12
+浇给	jiao;dw; gei;sk;	1
+嚼嚼嚼	jiao;kc; jiao;kc; jiao;kc;	7
+蕉绿	jiao;ch; lv;su;	4
+焦虑型	jiao;rh; lv;hx; xing;kt;	0
+椒丘	jiao;my; qiu;ja;	2
+角人	jiao;dy; ren;pn;	0
+酵色	jiao;yz; se;db;	0
+焦香	jiao;rh; xiang;ho;	334
+解斑	jie;dn; ban;ww;	0
+解班	jie;dn; ban;wl;	0
+捷风	jie;fz; feng;jx;	0
+接接接	jie;fn; jie;fn; jie;fn;	1
+桀桀桀	jie;xm; jie;xm; jie;xm;	25
+接接接接	jie;fn; jie;fn; jie;fn; jie;fn;	0
+捷尼赛思	jie;fz; ni;ub; sai;bb; si;tx;	6
+杰帕德	jie;mh; pa;jb; de;rx;	0
+杰青	jie;mh; qing;fo;	332
+洁世一	jie;dk; shi;cv; yi;aa;	0
+接姨妈	jie;fn; yi;ny; ma;nm;	0
+近的很	jin;zj,zl; de;bu; hen;rg;	0
+金豆芽	jin;rb; dou;ab; ya;cy;	0
+金九封面预告	jin;rb; jiu;pv; feng;tc; mian;ao; yu;yy; gao;nk;	0
+金九含金量	jin;rb; jiu;pv; han;rk; jin;rb; liang;ol;	0
+金奎彬	jin;rb; kui;dt; bin;mp;	0
+筋膜刀	jin;vl; mo;od; dao;vp;	13
+金善旴	jin;rb; shan;yk; xu;oy;	0
+今汐	jin;rv; xi;dx;	0
+尽享美味	jin;id; xiang;wz; mei;yd; wei;kw;	6
+禁娱	jin;mu; yu;nt;	3
+精板	jing;mo; ban;my;	18
+惊封	jing;xx; feng;tc;	0
+净汉	jing;dy; han;dy;	0
+京沪对决	jing;wx; hu;dh; dui;yc; jue;dg;	0
+镜流	jing;je; liu;di;	2
+惊心妒怨	jing;xx; xin;dd; du;nh; yuan;xx;	0
+婧祎	jing;no; yi;pw;	0
+精粤	jing;mo; yue;pk;	2
+囧次元	jiong;kk; ci;dq; yuan;aw;	0
+囧囧囧	jiong;kk; jiong;kk; jiong;kk;	5
+酒搭子	jiu;dy; da;fk; zi;la;	0
+就放假啦	jiu;wy; fang;fw; jia;ry; la;kl;	1
+玖福记	jiu;wj; fu;pt; ji;yj;	0
+九黎城	jiu;pv; li;hu; cheng;ti;	1
+就凉快了	jiu;wy; liang;dx; kuai;xg; le;al;	7
+九龙城寨之围城	jiu;pv; long;yp; cheng;ti; zhai;bm; zhi;dn; wei;kw; cheng;ti;	0
+就跑路了	jiu;wy; pao;zb; lu;zk; le;al;	0
+旧赛季	jiu;lo; sai;bb; ji;hz;	0
+旧珍宝	jiu;lo; zhen;wp; bao;by;	1
+桔钓沙	ju;mk; diao;ju; sha;du;	1
+桔多多	ju;mk; duo;xx; duo;xx;	0
+居莱尔	ju;ug; lai;cl; er;dx;	0
+巨省电	ju;kk; sheng;uo; dian;ov,yv;	5
+巨香	ju;kk; xiang;ho;	21
+卷不动	juan;jv; bu;ab; dong;yl;	49
+卷死	juan;jv; si;db;	237
+军八	jun;bi; ba;pn;	180
+君霄	jun;yk; xiao;yo;	0
+卡比龙	ka;ub; bi;bb; long;yp;	0
+卡点到	ka;ub; dian;vh; dao;gd;	3
+咖啡液	ka;kk; fei;kf; ye;dw;	448
+卡芙卡	ka;ub; fu;cf; ka;ub;	0
+卡卡罗	ka;ub; ka;ub; luo;sx;	1
+卡卡尼亚	ka;ub; ka;ub; ni;ub; ya;ay;	0
+卡拉彼丘	ka;ub; la;fl; bi;rp; qiu;ja;	0
+卡拉米	ka;ub; la;fl; mi;bm;	0
+卡码	ka;ub; ma;um;	5
+卡摸	ka;ub; mo;fd;	0
+卡膜	ka;ub; mo;od;	1
+卡皮巴拉	ka;ub; pi;py; ba;sl; la;fl;	0
+卡维	ka;ub; wei;sv;	10
+卡砖	ka;ub; zhuan;uv;	1
+开抽	kai;ac; chou;fy;	1
+开货车	kai;ac; huo;rb; che;au;	51
+开看	kai;ac; kan;uo;	4
+凯茜娅	kai;uj; qian;cx; ya;ny;	0
+开始推理吧	kai;ac; shi;nk; tui;fv; li;wl; ba;kb;	4
+开睡	kai;ac; shui;ot;	1
+看短剧	kan;uo; duan;ub; ju;ud;	0
+坎特洛特	kan;tq; te;nc; luo;dk; te;nc;	3
+康娘	kang;gl; niang;nl;	0
+抗闪	kang;fj; shan;mr;	0
+康熙与路易十四	kang;gl; xi;ih; yu;va; lu;zk; yi;ow; shi;al; si;ke;	0
+抗遗忘	kang;fj; yi;zb; wang;wx;	33
+考的高	kao;lk; de;bu; gao;wk;	70
+烤盘饭	kao;hk; pan;vm; fan;uy;	5
+烤苕皮	kao;hk; shao;ck; pi;py;	0
+可爱鼠了	ke;dk; ai;vy; shu;jv; le;al;	0
+可画	ke;dk; hua;at;	114
+可可莉克	ke;dk; ke;dk; li;cd; ke;ux,ge;	0
+克拉盘	ke;ux,ge; la;fl; pan;vm;	0
+柯莱	ke;mk; lai;cl;	19
+珂蕾妲	ke;wk; lei;ct; da;nd;	0
+可琳	ke;dk; lin;wm;	1
+克洛琳德	ke;ux,ge; luo;dk; lin;wm; de;rx;	0
+刻魔	ke;wd; mo;gg;	0
+可颂猫	ke;dk; song;gy; mao;qt;	0
+可以嘟	ke;dk; yi;lr; du;ke;	0
+磕一个	ke;um; yi;aa; ge;rl;	0
+肯德基原神联动	ken;vo; de;rx; ji;ct; yuan;ix; shen;pu; lian;et; dong;yl;	0
+孔凤春	kong;zv; feng;jy; chun;io;	0
+空腹有氧	kong;bg; fu;ow; you;uo; yang;qy;	18
+空悬	kong;bg; xuan;qx;	192
+口碑分	kou;la; bei;uu; fen;bd;	0
+扣地	kou;fk; di;ty;	15
+苦茶子	ku;cg; cha;cm; zi;la;	11
+库蒂	ku;gi; di;cj;	2
+库迪	ku;gi; di;zy;	15
+库迪咖啡	ku;gi; di;zy; ka;kk; fei;kf;	0
+酷二狗	ku;yk; er;aa; gou;qj;	0
+快乐老友记	kuai;xg; le;px; lao;lb; you;uy; ji;yj;	0
+快团团	kuai;xg; tuan;kc; tuan;kc;	37
+狂暴女神	kuang;qw; bao;ou; nv;va; shen;pu;	0
+狂飙兄弟	kuang;qw; biao;qf; xiong;ke; di;bd;	0
+狂欢之椅	kuang;qw; huan;yq; zhi;dn; yi;mk;	12
+狂炫	kuang;qw; xuan;hx;	8
+奎八	kui;dt; ba;pn;	1
+奎桑提	kui;dt; sang;ym; ti;fz;	0
+亏贼	kui;ak; zei;bu;	1
+困飞了	kun;km; fei;vd; le;al;	1
+困晕	kun;km; yun;oi;	0
+困晕了	kun;km; yun;oi; le;al;	0
+扩图	kuo;fg; tu;kd;	5
+拉爆了	la;fl; bao;hu; le;al;	15
+拉拉队员	la;fl; la;fl; dui;er; yuan;kb;	14
+拉流	la;fl; liu;di;	3
+拉露恩	la;fl; lu;yk; en;yx;	0
+菈妮	la;cl; ni;nb;	136
+辣评	la;xu; ping;yp;	10
+拉乌	la;fl; wu;pa;	13
+徕芬	lai;rl; fen;cf;	1
+来福大酒店	lai;am; fu;pt; da;ar; jiu;dy; dian;gv;	0
+莱卡恩	lai;cl; ka;ub; en;yx;	0
+莱欧	lai;cl; ou;qq;	0
+莱欧斯利	lai;cl; ou;qq; si;cj; li;hd;	0
+莱西奥	lai;cl; xi;ak,wk; ao;pd;	8
+莱伊	lai;cl; yi;ry,rp;	9
+来优品	lai;am; you;ry; pin;kk;	0
+懒得喷	lan;xb; de;rc; pen;kb;	11
+烂柯山	lan;hl; ke;mk; shan;kl;	0
+蓝锁	lan;cm; suo;jb;	0
+岚图	lan;uf; tu;kd;	52
+兰湘子	lan;bs; xiang;do; zi;la;	1
+蓝星花	lan;cm; xing;ou; hua;cb;	0
+蓝盈莹演技	lan;cm; ying;nm; ying;cy; yan;db; ji;fv;	0
+老白不喝酒	lao;lb; bai;po; bu;ab; he;kr; jiu;dy;	0
+牢弟	lao;bn; di;bd;	0
+牢芬	lao;bn; fen;cf;	0
+老高考	lao;lb; gao;wk; kao;lk;	0
+老股	lao;lb; gu;ou;	86
+老鲤	lao;lb; li;yl;	3
+老破小	lao;lb; po;up; xiao;lb;	363
+老深渊	lao;lb; shen;dm; yuan;dl;	1
+老天奶	lao;lb; tian;ad; nai;nn;	0
+老头杯	lao;lb; tou;dd; bei;mb;	0
+老碗会	lao;lb; wan;uv; hui;ry;	0
+劳资蜀道山	lao;cl; zi;db; shu;si; dao;zz; shan;kl;	0
+累的很	lei;tx; de;bu; hen;rg;	13
+擂饭	lei;ft; fan;uy;	1
+累麻了	lei;tx; ma;gm; le;al;	1
+镭射票	lei;jt; she;uc; piao;xu;	1
+累鼠	lei;tx; shu;jv;	0
+镭塔	lei;jt; ta;tk;	0
+雷兹	lei;yt; zi;by;	68
+冷龙峰	leng;ds; long;yp; feng;uf;	0
+离别开出花	li;wn; bie;kd; kai;ac; chu;uu; hua;cb;	0
+里芙	li;tt; fu;cf;	0
+李耕耘	li;mz; geng;lj; yun;ly;	0
+李火旺	li;mz; huo;br,rb; wang;ow;	0
+立减金	li;wb; jian;dk; jin;rb;	15
+李凯尔	li;mz; kai;uj; er;dx;	0
+立库	li;wb; ku;gi;	1
+离了个大谱	li;wn; le;al; ge;rl; da;ar; pu;yo;	18
+李莲花	li;mz; lian;ci; hua;cb;	2
+李梦承认恋情	li;mz; meng;mx; cheng;ln; ren;yr; lian;wx; qing;xo;	0
+李慕婉	li;mz; mu;cx; wan;nv;	0
+李炮	li;mz; pao;hb;	0
+离谱不	li;wn; pu;yo; bu;ab;	0
+黎深	li;hu; shen;dm;	0
+历史最大规模	li;il; shi;kn; zui;oy; da;ar; gui;fj; mo;md;	2
+黎医生	li;hu; yi;ku; sheng;pf;	0
+俩个月	lia;rl; ge;rl; yue;ke;	31
+俩件	lia;rl; jian;rn;	4
+联动套餐	lian;et; dong;yl; tao;dg; can;dg;	2
+练肩	lian;sd; jian;ho;	110
+链接地	lian;ji; jie;fn; di;ty;	0
+连金	lian;zi; jin;rb;	0
+连麻	lian;zi; ma;gm;	1
+恋与深空	lian;wx; yu;va; shen;dm; kong;bg;	0
+链在一起	lian;ji; zai;ut; yi;aa; qi;tj;	6
+连赞	lian;zi; zan;nb;	9
+恋综	lian;wx; zong;su;	13
+两癌	liang;ar; ai;bu;	3
+量大管饱	liang;ol; da;ar; guan;vl; bao;ub;	61
+两荤一素	liang;ar; hun;ci; yi;aa; su;fx;	26
+两命	liang;ar; ming;re;	23
+晾完了	liang;ox; wan;by; le;al;	1
+两晚上	liang;ar; wan;oe; shang;ba;	23
+两卸	liang;ar; xie;ve;	0
+廖朵朵	liao;gp; duo;jm; duo;jm;	0
+林俊杰原唱	lin;mm; jun;rw; jie;mh; yuan;ix; chang;ko;	0
+林尼	lin;mm; ni;ub;	4
+林致	lin;mm; zhi;gw;	3
+绫华	ling;sw; hua;ru;	24
+菱花白	ling;cw; hua;cb; bai;po;	0
+领结猫	ling;ry; jie;sk; mao;qt;	0
+铃兰花	ling;js; lan;bs; hua;cb;	9
+灵鹿	ling;eh; lu;gb;	3
+零命	ling;ys; ming;re;	33
+绫人	ling;sw; ren;pn;	19
+令人感叹	ling;rs; ren;pn; gan;wx; tan;ky;	74
+令使	ling;rs; shi;rl;	6
+零食很忙	ling;ys; shi;rg; hen;rg; mang;xw;	0
+零食有鸣	ling;ys; shi;rg; you;uo; ming;kn;	0
+零糖	ling;ys; tang;mk;	21
+玲王	ling;ws; wang;at;	3
+灵悦币	ling;eh; yue;xx; bi;pj;	0
+领展	ling;ry; zhan;uy;	17
+六格	liu;wb; ge;mk;	29
+刘回	liu;wd; hui;kk;	4
+刘佳梁	liu;wd; jia;rt; liang;dm;	0
+榴莲的	liu;mt; lian;ci; de;bu;	0
+流麻	liu;di; ma;gm;	0
+六命	liu;wb; ming;re;	24
+柳条人	liu;me; tiao;wm; ren;pn;	2
+柳星闻	liu;me; xing;ou; wen;me;	0
+留子	liu;pt; zi;la;	17
+泷泷	long;dl; long;dl;	0
+龙茅	long;yp; mao;cm;	0
+漏音	lou;dy; yin;lo;	60
+陆放	lu;ej; fang;fw;	6
+卤货	lu;bx; huo;rb;	11
+陆景和	lu;ej; jing;ox; he;hk;	3
+鹿茸菇	lu;gb; rong;ce; gu;cg;	4
+炉岩碳	lu;hh; yan;uu; tan;uh;	0
+卢昱晓	lu;bu; yu;ol; xiao;ow;	0
+鹭卓	lu;zn; zhuo;bu;	0
+乱回	luan;uv; hui;kk;	2
+萝卜快跑	luo;cx; bo;ld; kuai;xg; pao;zb;	14
+罗彩	luo;sx; cai;cp;	0
+罗彩签	luo;sx; cai;cp; qian;vq;	0
+落地醒	luo;ck; di;ty; xing;yu;	4
+落匪	luo;ck; fei;kf;	0
+洛琪希	luo;dk; qi;wb; xi;xj;	1
+螺丝咕姆	luo;ix; si;sa; gu;kg; mu;nm;	0
+罗言	luo;sx; yan;wk;	0
+绿老头	lv;su; lao;lb; tou;dd;	0
+旅行必备搭子	lv;fy; xing;rd; bi;xp; bei;wt; da;fk; zi;la;	0
+旅游搭子	lv;fy; you;dz; da;fk; zi;la;	0
+玛恩纳	ma;wm; en;yx; na;sn;	0
+麻妃	ma;gm; fei;nj;	0
+马记永	ma;va; ji;yj; yong;du;	1
+玛琅	ma;wm; lang;wl;	0
+马立奥	ma;va; li;wb; ao;pd;	0
+吗喽	ma;km; lou;kn;	0
+妈沫	ma;nm; mo;dw;	2
+玛薇卡	ma;wm; wei;cj; ka;ub;	0
+马伍旺	ma;va; wu;rw; wang;ow;	0
+卖车的	mai;ud; che;au; de;bu;	0
+麦恩莉	mai;fw; en;yx; li;cd;	0
+买咖啡	mai;ad; ka;kk; fei;kf;	0
+麦门	mai;fw; men;dv;	0
+卖西瓜	mai;ud; xi;ak,wk; gua;in,vd;	41
+迈泽裕丰	mai;zw; ze;df; yu;pg; feng;sl,af,al;	0
+曼波	man;oy; bo;dp;	10
+漫播	man;dy; bo;ft;	6
+漫长的季节	man;dy; chang;pn; de;bu; ji;hz; jie;ce;	0
+满阶	man;dl; jie;ej;	6
+满米	man;dl; mi;bm;	0
+满穗	man;dl; sui;hx;	0
+曼塔	man;oy; ta;tk;	5
+漫蛙	man;dy; wa;it;	0
+满小饱	man;dl; xiao;lb; bao;ub;	0
+满油	man;dl; you;dy;	35
+满油满电	man;dl; you;dy; man;dl; dian;ov,yv;	5
+盲抽	mang;wo; chou;fy;	6
+冒大仙	mao;oo; da;ar; xian;ru;	0
+猫雷	mao;qt; lei;yt;	2
+猫猫虫	mao;qt; mao;qt; chong;vd;	4
+猫猫祟祟	mao;qt; mao;qt; sui;iu; sui;iu;	0
+茅子	mao;cm; zi;la;	6
+妹宝	mei;nw; bao;by;	6
+没超时	mei;du; chao;tk; shi;oc;	6
+梅冻	mei;mm; dong;dd;	2
+玫瑰的故事	mei;ww; gui;wg; de;bu; gu;gw; shi;gy;	3
+美国女人	mei;yd; guo;ky; nv;va; ren;pn;	0
+魅惑菇	mei;gw; huo;gx; gu;cg;	25
+没苦硬吃	mei;du; ku;cg; ying;ug; chi;kv;	0
+没捏	mei;du; nie;ft;	1
+梅努	mei;mm; nu;nl;	16
+梅瑟莫	mei;mm; se;wb; mo;cd;	0
+没啥车	mei;du; sha;kg; che;au;	6
+没审	mei;du; shen;bu;	9
+没逝	mei;du; shi;zj;	1
+美团优选	mei;yd; tuan;kc; you;ry; xuan;ze;	122
+美团月付	mei;yd; tuan;kc; yue;ke; fu;rc;	2
+没舞台	mei;du; wu;pf; tai;sk;	0
+蒙格	meng;cu; ge;mk;	38
+萌兰	meng;co; lan;bs;	2
+猛兽派对	meng;qm; shou;bk; pai;dy; dui;yc;	0
+萌探	meng;co; tan;fm;	4
+孟宴臣	meng;zm; yan;bn; chen;kl;	0
+梦中情车	meng;mx; zhong;kl; qing;xo; che;au;	3
+觅长生	mi;vj; chang;pn; sheng;pf;	3
+米池	mi;bm; chi;dy;	1
+米村拌饭	mi;bm; cun;mc; ban;fb; fan;uy;	0
+迷宫饭	mi;zm; gong;bk; fan;uy;	13
+米哈游的	mi;bm; ha;kk; you;dz; de;bu;	0
+米家游戏	mi;bm; jia;bu; you;dz; xi;yg;	7
+眯觉	mi;om; jue;xj;	1
+米利欧	mi;bm; li;hd; ou;qq;	0
+米米嘟	mi;bm; mi;bm; du;ke;	0
+米桑	mi;bm; sang;ym;	2
+秘塔	mi;hb; ta;tk;	14
+蜜桃四季春	mi;bi; tao;mv; si;ke; ji;hz; chun;io;	2
+迷妄之塔	mi;zm; wang;wn; zhi;dn; ta;tk;	0
+米学长	mi;bm; xue;xz; zhang;pn;	2
+米游	mi;bm; you;dz;	2
+迷之操作	mi;zm; zhi;dn; cao;fm; zuo;rv;	44
+面刀	mian;ao; dao;vp;	3
+免胶	mian;de; jiao;of;	8
+免拉手	mian;de; la;fl; shou;pf;	0
+免五	mian;de; wu;aw;	36
+喵梵思	miao;kt; fan;mf; si;tx;	0
+喵斯	miao;kt; si;cj;	6
+乜嘢	mie;vv; ye;ky;	7
+鸣草	ming;kn; cao;cu;	8
+鸣潮	ming;kn; chao;do;	4
+鸣女	ming;kn; nv;va;	2
+明神亚贵	ming;oo; shen;pu; ya;ay; gui;vb;	0
+鸣式	ming;kn; shi;yg;	5
+名字快闪挑战	ming;xk; zi;bz; kuai;xg; shan;mr; tiao;fv; zhan;vg;	0
+命座	ming;re; zuo;gr;	62
+膜拜膜拜你	mo;od; bai;uf; mo;od; bai;uf; ni;rx;	0
+魔方新世界	mo;gg; fang;wv; xin;lj; shi;cv; jie;tj;	0
+摸会鱼	mo;fd; hui;ry; yu;da;	18
+抹角	mo;fw; jiao;dy;	5
+茉莉白	mo;cw; li;cd; bai;po;	1
+茉莉奶白	mo;cw; li;cd; nai;nn; bai;po;	0
+茉莉奶绿	mo;cw; li;cd; nai;nn; lv;su;	9
+末路狂花钱	mo;am; lu;zk; kuang;qw; hua;cb; qian;jj;	0
+莫米松	mo;cd; mi;bm; song;mg;	2
+默杀	mo;lq; sha;xm;	3
+魔术特调	mo;gg; shu;md; te;nc; tiao;yk;	0
+茉酸奶	mo;cw; suan;yw; nai;nn;	0
+模玩熊	mo;md; wan;wy; xiong;sh;	2
+墨雨云间	mo;lt; yu;ad; yun;ag,es; jian;mo;	0
+墨之影	mo;lt; zhi;dn; ying;op;	0
+暮蝶	mu;co; die;im;	0
+母鸡卡	mu;md; ji;yn; ka;ub;	0
+木偶师	mu;ur; ou;rd; shi;lj;	6
+暮色回响	mu;co; se;db; hui;kk; xiang;kk;	0
+目移	mu;ke; yi;hx;	1
+姆总	mu;nm; zong;bx;	85
+哪几款	na;ke; ji;pv; kuan;tq;	32
+那莫	na;ve; mo;cd;	0
+拿捏我	na;ru; nie;ft; wo;ga;	0
+那维莱特	na;ve; wei;sv; lai;cl; te;nc;	0
+娜维娅	na;ne; wei;sv; ya;ny;	0
+纳西妲	na;sn; xi;ak,wk; da;nd;	21
+拿一趟	na;ru; yi;aa; tang;tk;	1
+那英第一	na;ve; ying;cy; di;vd; yi;aa;	0
+那英天后回归	na;ve; ying;cy; tian;ad; hou;ik; hui;kk; gui;le;	0
+那远山	na;ve; yuan;zy; shan;kl;	0
+奈宝	nai;du; bao;by;	0
+耐摔王	nai;ec; shuai;fu; wang;at;	0
+奶油杯	nai;nn; you;dy; bei;mb;	1
+耐造	nai;ec; zao;zk;	142
+南蚌	nan;ug; bang;if;	1
+难蚌	nan;yv; bang;if;	10
+难崩	nan;yv; beng;uo;	5
+南次卧	nan;ug; ci;dq; wo;ib;	2
+男德	nan;tl; de;rx;	67
+楠火锅	nan;mg; huo;br,rb; guo;jn;	0
+难评	nan;yv; ping;yp;	3
+男摄	nan;tl; she;fy;	11
+内耗自己	nei;kr; hao;lm; zi;po; ji;kv;	0
+能报的	neng;sb; bao;fy; de;bu;	0
+能接受不	neng;sb; jie;fn; shou;vy; bu;ab;	0
+你比星光美丽	ni;rx; bi;bb; xing;ou; guang;xe; mei;yd; li;ad;	0
+你的宝	ni;rx; de;bu; bao;by;	0
+妮芙	ni;nb; fu;cf;	5
+你个人机	ni;rx; ge;rl; ren;pn; ji;mj;	0
+你还挑上了	ni;rx; hai;zb; tiao;fv; shang;ba; le;al;	0
+你好香	ni;rx; hao;nz; xiang;ho;	2
+你好星期六	ni;rx; hao;nz; xing;ou; qi;co; liu;wb;	6
+妮姬	ni;nb; ji;ni;	5
+尼科	ni;ub; ke;hd;	66
+尼菈	ni;ub; la;cl;	0
+你摸鱼	ni;rx; mo;fd; yu;da;	0
+你切记	ni;rx; qie;qd; ji;yj;	0
+你善	ni;rx; shan;yk;	0
+你是我的英雄	ni;rx; shi;oz; wo;ga; de;bu; ying;cy; xiong;uv;	3
+你听哥说	ni;rx; ting;kj; ge;kk; shuo;yx;	0
+你我皆是黑马	ni;rx; wo;ga; jie;bb; shi;oz; hei;lh; ma;va;	27
+你无敌了	ni;rx; wu;ay; di;uw; le;al;	1
+你小汁	ni;rx; xiao;lb; zhi;du;	0
+逆行人生	ni;zn; xing;rd; ren;pn; sheng;pf;	5
+年包	nian;pf; bao;bs;	0
+年番	nian;pf; fan;ct;	3
+念西	nian;rx; xi;ak,wk;	0
+捏脸码	nie;ft; lian;oq; ma;um;	0
+宁芙	ning;bd; fu;cf;	20
+宁芙奖	ning;bd; fu;cf; jiang;ld;	0
+宁红夜	ning;bd; hong;sg; ye;ww;	0
+柠季	ning;md; ji;hz;	1
+柠柠	ning;md; ning;md;	0
+牛的嘞	niu;pu; de;bu; le;kl;	0
+牛魔的	niu;pu; mo;gg; de;bu;	0
+牛脾肽	niu;pu; pi;ou; tai;ot;	0
+纽强	niu;si; qiang;gi;	1
+牛哇	niu;pu; wa;kt;	17
+糯香	nuo;me; xiang;ho;	35
+糯香柠檬茶	nuo;me; xiang;ho; ning;md; meng;mu; cha;cm;	0
+女仆长	nv;va; pu;rb; chang;pn;	15
+女骑	nv;va; qi;mk;	1
+哦莫哦莫	o;kw; mo;cd; o;kw; mo;cd;	1
+欧尔班	ou;qq; er;dx; ban;wl;	3
+欧狗	ou;qq; gou;qj;	1
+帕美	pa;jb; mei;yd;	28
+帕恰狗	pa;jb; qia;xk; gou;qj;	0
+趴睡	pa;zb; shui;ot;	13
+排发	pai;ff; fa;fy;	0
+攀果地	pan;mu; guo;tm; di;ty;	0
+潘宏	pan;dt; hong;bs;	0
+盘前	pan;vm; qian;bd;	178
+滂臭	pang;df; chou;zq;	2
+胖哥俩	pang;ob; ge;kk; lia;rl;	5
+庞庞	pang;gl; pang;gl;	5
+抛瓦	pao;fl; wa;ad;	15
+佩拉	pei;rj; la;fl;	67
+胚膜	pei;op; mo;od;	2
+陪拍	pei;ek; pai;fb;	0
+裴文宣	pei;fy; wen;wx; xuan;bd;	0
+裴相	pei;fy; xiang;mo;	0
+配享太庙	pei;yj; xiang;wz; tai;dd; miao;gy;	15
+陪一根	pei;ek; yi;aa; gen;mg;	0
+喷色	pen;kb; se;db;	1
+朋友费	peng;oo; you;uy; fei;fb;	0
+披哥	pi;fp; ge;kk;	19
+匹诺康尼	pi;ke; nuo;yk; kang;gl; ni;ub;	0
+痞欠	pi;bk; qian;dr;	0
+片姐	pian;pv; jie;nq;	1
+漂移模拟器	piao;du; yi;hx; mo;md; ni;fr; qi;kk;	0
+拼好饭	pin;fk; hao;nz; fan;uy;	0
+平仓线	ping;au; cang;rv; xian;sj;	58
+平打	ping;au; da;fd;	5
+苹果香	ping;cp; guo;tm; xiang;ho;	16
+破抵	po;up; di;fu;	0
+破防的	po;up; fang;ef; de;bu;	0
+破防流	po;up; fang;ef; liu;di;	1
+破价	po;up; jia;rj;	0
+破韧	po;up; ren;wr;	0
+普安特	pu;bo; an;bn; te;nc;	39
+普农	pu;bo; nong;by;	0
+起不来一点	qi;tj; bu;ab; lai;am; yi;aa; dian;vh;	0
+期待住了	qi;co; dai;rc; zhu;rv; le;al;	2
+起发	qi;tj; fa;fy;	1
+奇迹行者	qi;dk; ji;zb; xing;rd; zhe;lo;	0
+旗舰端	qi;fb; jian;vj; duan;le;	0
+旗舰新品	qi;fb; jian;vj; xin;lj; pin;kk;	5
+奇拉比	qi;dk; la;fl; bi;bb;	113
+起来的早	qi;tj; lai;am; de;bu; zao;ou;	2
+奇兰	qi;dk; lan;bs;	7
+七老板	qi;av; lao;lb; ban;my;	0
+绮良良	qi;sk; liang;dg; liang;dg;	0
+奇萌	qi;dk; meng;co;	1
+其妙的	qi;cb; miao;nu; de;bu;	9
+弃赛	qi;wc; sai;bb;	43
+漆扇	qi;du; shan;hx;	0
+七升八	qi;av; sheng;pc; ba;pn;	0
+七圣召唤	qi;av; sheng;yt; zhao;dk; huan;kr;	8
+棋手战鹰	qi;mb; shou;pf; zhan;vg; ying;gn;	0
+祁厅长	qi;pe; ting;id; zhang;pn;	20
+奇物	qi;dk; wu;nw;	34
+齐夏	qi;wl; xia;bw;	0
+七夜雪预约	qi;av; ye;ww; xue;ye; yu;yy; yue;su;	0
+祁煜	qi;pe; yu;hl;	0
+七月啦	qi;av; yue;ke; la;kl;	0
+恰巴塔	qia;xk; ba;sl; ta;tk;	1
+前刺	qian;bd; ci;ud;	13
+前导线	qian;bd; dao;sc; xian;sj;	6
+千粉	qian;pu; fen;mf;	31
+千机点	qian;pu; ji;mj; dian;vh;	0
+千泷	qian;pu; long;dl;	18
+千切	qian;pu; qie;qd;	3
+前任哥	qian;bd; ren;rw; ge;kk;	0
+钱塘区	qian;jj; tang;tk; qu;kx;	5
+千织	qian;pu; zhi;sv;	0
+强实名	qiang;gi; shi;bd; ming;xk;	0
+强爽	qiang;gi; shuang;dx;	3
+谯国夫人	qiao;yh; guo;ky; fu;er; ren;pn;	1
+巧克力和酥油花	qiao;gk; ke;ux,ge; li;vp; he;hk; su;yh; you;dy; hua;cb;	0
+乔殊	qiao;yl; shu;dw;	0
+且初	qie;oa; chu;pd;	5
+茄皇	qie;ck; huang;bw;	5
+切煤	qie;qd; mei;hm;	0
+秦彻	qin;ih; che;rd;	0
+琴诺	qin;wv; nuo;yk;	0
+亲亲卡	qin;lm; qin;lm; ka;ub;	0
+勤天	qin;cl; tian;ad;	0
+青草蛋糕	qing;fo; cao;cu; dan;zi; gao;mh;	0
+清出去	qing;do; chu;uu; qu;ts;	18
+青春没有售价	qing;fo; chun;io; mei;du; you;uo; shou;rk; jia;rj;	0
+轻抖	qing;ij; dou;fd;	5
+青甘	qing;fo; gan;ca;	13
+情感本	qing;xo; gan;wx; ben;ma;	0
+青柑普洱	qing;fo; gan;mg; pu;bo; er;de;	12
+清汉女	qing;do; han;dy; nv;va;	0
+青年大学习	qing;fo; nian;pf; da;ar; xue;xz; xi;vd;	21
+青年邓颖超	qing;fo; nian;pf; deng;ye; ying;by; chao;tk;	0
+情热	qing;xo; re;fh;	34
+轻乳茶	qing;ij; ru;vv; cha;cm;	1
+清瘟	qing;do; wen;bm;	95
+请问呢	qing;yo; wen;mk; ne;kb;	0
+情绪价值	qing;xo; xu;so; jia;rj; zhi;rq;	0
+情绪上头	qing;xo; xu;so; shang;ba; tou;dd;	38
+情绪稳定的人	qing;xo; xu;so; wen;hx; ding;bz; de;bu; ren;pn;	15
+丘大叔	qiu;ja; da;ar; shu;uy;	0
+求溺爱	qiu;au,ad; ni;dg; ai;vy;	0
+邱宇辰	qiu;qe; yu;by; chen;iy;	0
+佢哋	qu;rj; di;ky;	2
+祛魅	qu;pq; mei;gw;	122
+曲娘	qu;kc; niang;nl;	0
+蛐蛐你	qu;iq; qu;iq; ni;rx;	0
+趣影	qu;ty; ying;op;	0
+拳补	quan;ju; bu;pb;	0
+全款拿下	quan;rw; kuan;tq; na;ru; xia;ab;	6
+拳刃	quan;ju; ren;dd;	9
+圈刹	quan;kv; sha;xd;	1
+全随机	quan;rw; sui;eo; ji;mj;	9
+全歪	quan;rw; wai;bv;	1
+雀食	que;xv; shi;rg;	16
+燃热	ran;hh; re;fh;	14
+饶子	rao;uw; zi;la;	1
+热的很	re;fh; de;bu; hen;rg;	2
+热的我	re;fh; de;bu; wo;ga;	0
+热点宝	re;fh; dian;vh; bao;by;	0
+热鼠	re;fh; shu;jv;	0
+人教人	ren;pn; jiao;lw; ren;pn;	8
+人鱼已杀青	ren;pn; yu;da; yi;kv; sha;xm; qing;fo;	0
+任志达	ren;rw; zhi;tx; da;zd;	1
+日谷	ri;ka; gu;bk;	2
+日咖	ri;ka; ka;kk;	0
+日落之城	ri;ka; luo;ck; zhi;dn; cheng;ti;	0
+日奈	ri;ka; nai;du;	6
+容貌焦虑	rong;bg; mao;ve; jiao;rh; lv;hx;	63
+荣耀笔记本	rong;cm; yao;gv; bi;vm; ji;yj; ben;ma;	2
+荣耀发布会	rong;cm; yao;gv; fa;fy; bu;uj; hui;ry;	3
+柔光板	rou;mm; guang;xe; ban;my;	17
+如果我	ru;nk; guo;tm; wo;ga;	0
+入侵日	ru;pn; qin;ry; ri;ka;	0
+如是心	ru;nk; shi;oz; xin;dd;	1
+如屿得水	ru;nk; yu;uy; de;rc; shui;ln;	0
+阮梅	ruan;ey; mei;mm;	103
+芮娜	rui;cn; na;ne;	0
+锐评	rui;jx; ping;yp;	74
+弱网	ruo;gg; wang;kx;	48
+若月亮	ruo;ck; yue;ke; liang;wj;	0
+撒娇八连	sa;fw; jiao;nl; ba;pn; lian;zi;	0
+萨勒芬妮	sa;ci; le;gl; fen;cf; ni;nb;	2
+赛年	sai;bb; nian;pf;	0
+赛索斯	sai;bb; suo;ux; si;cj;	0
+散宝	san;cw; bao;by;	0
+三幻	san;ae; huan;yv;	0
+三块冰	san;ae; kuai;tg; bing;du;	4
+三梦奇缘	san;ae; meng;mx; qi;dk; yuan;su;	0
+三命	san;ae; ming;re;	28
+三谋	san;ae; mou;ym;	1
+伞少女	san;ru; shao;xp; nv;va;	0
+三月七	san;ae; yue;ke; qi;av;	0
+三月兽	san;ae; yue;ke; shou;bk;	0
+三砖移步挑战	san;ae; zhuan;uv; yi;hx; bu;vu; tiao;fv; zhan;vg;	0
+桑耳	sang;ym; er;ol;	0
+桑启	sang;ym; qi;hk;	2
+桑文	sang;ym; wen;wx;	8
+桑延	sang;ym; yan;zv;	0
+扫个号	sao;fe; ge;rl; hao;kk;	0
+扫这个码	sao;fe; zhe;zw; ge;rl; ma;um;	4
+森贝儿	sen;mm; bei;kr; er;pv;	0
+沙湖道中遇雨	sha;du; hu;do; dao;zz; zhong;kl; yu;zd; yu;ad;	9
+莎弥拉	sha;cu; mi;gx; la;fl;	1
+沙男	sha;du; nan;tl;	1
+啥实力	sha;kg; shi;bd; li;vp;	0
+沙特杯	sha;du; te;nc; bei;mb;	0
+刹停	sha;xd; ting;rd;	129
+莎头	sha;cu; tou;dd;	0
+鲨鱼妹	sha;dy; yu;da; mei;nw;	1
+鲨鱼娘	sha;dy; yu;da; niang;nl;	0
+杀猪粉	sha;xm; zhu;qo; fen;mf;	3
+山本裤	shan;kl; ben;ma; ku;pi;	0
+闪光的夏天	shan;mr; guang;xe; de;bu; xia;bw; tian;ad;	0
+闪魂	shan;mr; hun;yg;	0
+山野栀子	shan;kl; ye;ly; zhi;mv; zi;la;	0
+善宰	shan;yk; zai;bx;	0
+上春山	shang;ba; chun;io; shan;kl;	0
+上黑	shang;ba; hei;lh;	0
+上拉如	shang;ba; la;fl; ru;nk;	0
+上斜	shang;ba; xie;rd;	0
+上压力	shang;ba; ya;id; li;vp;	0
+少考	shao;xp; kao;lk;	31
+少萝	shao;xp; luo;cx;	0
+少少冰	shao;xp; shao;xp; bing;du;	5
+少熙	shao;xp; xi;ih;	0
+蛇兜	she;ib; dou;pe;	2
+社恐了	she;pt; kong;gx; le;al;	0
+摄殓	she;fy; lian;dq;	2
+社牛	she;pt; niu;pu;	98
+奢石	she;do; shi;ak;	3
+神碑	shen;pu; bei;uu;	0
+申鹤	shen;ol,yl; he;bn;	19
+深痕	shen;dm; hen;bg;	7
+神会员	shen;pu; hui;ry; yuan;kb;	0
+什金	shen;ru; jin;rb;	202
+沈金	shen;de; jin;rb;	8
+神金	shen;pu; jin;rb;	0
+神秘窥视	shen;pu; mi;hb; kui;bj; shi;pj;	0
+沈泉锐	shen;de; quan;bu; rui;jx;	0
+神树坪	shen;pu; shu;mc; ping;tp;	1
+神偷奶爸前传	shen;pu; tou;rd; nai;nn; ba;fb; qian;bd; zhuan;rv;	0
+沈玉容	shen;de; yu;wd; rong;bg;	0
+神运	shen;pu; yun;zy;	6
+神中神	shen;pu; zhong;kl; shen;pu;	17
+深中通道	shen;dm; zhong;kl; tong;zy; dao;zz;	86
+升级枪	sheng;pc; ji;sj; qiang;mv;	0
+绳匠	sheng;sd; jiang;kj;	2
+生咖	sheng;pf; ka;kk;	0
+省力版爬泰山	sheng;uo; li;vp; ban;py; pa;vb; tai;iu; shan;kl;	0
+生日场	sheng;pf; ri;ka; chang;tp;	10
+生态缸	sheng;pf; tai;tx; gang;fg;	16
+升糖	sheng;pc; tang;mk;	289
+省心租	sheng;uo; xin;dd; zu;hq;	0
+生腌	sheng;pf; yan;od;	86
+生椰	sheng;pf; ye;me;	8
+生椰拿铁	sheng;pf; ye;me; na;ru; tie;jf;	33
+十八籽	shi;al; ba;pn; zi;mz;	0
+石膏娃娃	shi;ak; gao;wo; wa;nt; wa;nt;	0
+十个勤天	shi;al; ge;rl; qin;cl; tian;ad;	0
+时光代理人	shi;oc; guang;xe; dai;ry; li;wl; ren;pn;	13
+时光徽章	shi;oc; guang;xe; hui;rx; zhang;lu;	1
+十剪纸	shi;al; jian;bd,db; zhi;su;	0
+世界计划	shi;cv; jie;tj; ji;yu; hua;gd;	0
+世界之外	shi;cv; jie;tj; zhi;dn; wai;xb;	0
+时空之影	shi;oc; kong;bg; zhi;dn; ying;op;	0
+时空中的绘旅人	shi;oc; kong;bg; zhong;kl; de;bu; hui;sy; lv;fy; ren;pn;	4
+石粒	shi;ak; li;ml;	2
+实力了	shi;bd; li;vp; le;al;	0
+十美	shi;al; mei;yd;	3
+诗情画奕	shi;yc; qing;xo; hua;at; yi;wd;	0
+蚀日者	shi;ui; ri;ka; zhe;lo;	0
+十日终焉	shi;al; ri;ka; zhong;sd; yan;vh;	0
+试纱	shi;yg; sha;su;	1
+试师	shi;yg; shi;lj;	0
+柿柿如意	shi;mj; shi;mj; ru;nk; yi;lx;	1
+时团	shi;oc; tuan;kc;	30
+失温	shi;pf; wen;dm;	293
+市五所	shi;wj; wu;aw; suo;hj;	0
+视线不良	shi;pj; xian;sj; bu;ab; liang;dg;	0
+石油杯	shi;ak; you;dy; bei;mb;	0
+蚀月	shi;ui; yue;ke;	1
+狮子王国	shi;qj; zi;la; wang;at; guo;ky;	0
+受不了一点	shou;vy; bu;ab; liao;al; yi;aa; dian;vh;	0
+收藏卡	shou;jw; cang;ci; ka;ub;	18
+收官快乐	shou;jw; guan;bl; kuai;xg; le;px;	0
+手机爹	shou;pf; ji;mj; die;fx;	0
+首考	shou;bz; kao;lk;	192
+首口	shou;bz; kou;la;	0
+收纳师	shou;jw; na;sn; shi;lj;	24
+首评	shou;bz; ping;yp;	5
+首师附	shou;bz; shi;lj; fu;ec;	2
+数藏	shu;mw; cang;ci;	23
+蜀道山	shu;si; dao;zz; shan;kl;	0
+树恩	shu;mc; en;yx;	0
+数据坞	shu;mw; ju;fg; wu;tw;	0
+树熟	shu;mc; shu;wh;	2
+薯薯	shu;co; shu;co;	0
+暑托	shu;oo; tuo;fq;	0
+戍卫	shu;wd; wei;ea;	19
+树夏	shu;mc; xia;bw;	0
+束状纹理	shu;gr; zhuang;lq; wen;sw; li;wl;	0
+刷小红书	shua;ud; xiao;lb; hong;sg; shu;vd;	20
+帅的嘞	shuai;lj; de;bu; le;kl;	0
+双减	shuang;yy; jian;dk;	435
+爽局	shuang;dx; ju;uk;	3
+双四	shuang;yy; si;ke;	14
+水兵月	shui;ln; bing;qb; yue;ke;	35
+水陈	shui;ln; chen;ed;	29
+谁发明的	shui;yv; fa;fy; ming;oo; de;bu;	19
+水果桶	shui;ln; guo;tm; tong;my;	3
+谁家好人	shui;yv; jia;bu; hao;nz; ren;pn;	3
+水溜鸟	shui;ln; liu;dt; niao;na;	0
+水龙王	shui;ln; long;yp; wang;at;	1
+睡懵了	shui;ot; meng;xo; le;al;	4
+水捏捏	shui;ln; nie;ft; nie;ft;	0
+朔尔茨	shuo;no; er;dx; ci;cq;	51
+四个朋友	si;ke; ge;rl; peng;oo; you;uy;	0
+司空震	si;vk; kong;bg; zhen;yi;	19
+司美格鲁肽	si;vk; mei;yd; ge;mk; lu;yo; tai;ot;	6
+四命	si;ke; ming;re;	11
+死鸟	si;db; niao;na;	23
+斯普拉遁	si;cj; pu;bo; la;fl; dun;zo;	4
+死侍与金刚狼	si;db; shi;rc; yu;va; jin;rb; gang;kd; lang;ql;	1
+斯泰拉	si;cj; tai;iu; la;fl;	10
+司藤	si;vk; teng;cu;	121
+四巡	si;ke; xun;zv;	10
+肆意天气	si;ey; yi;lx; tian;ad; qi;pv;	0
+四斋	si;ke; zhai;we;	5
+私斋	si;hs; zhai;we;	0
+松弛感	song;mg; chi;gy; gan;wx;	36
+松雀	song;mg; que;xv;	0
+搜剧	sou;fy; ju;ud;	0
+速比特	su;zu; bi;bb; te;nc;	0
+肃国公	su;yb; guo;ky; gong;bs;	0
+溯洄	su;do; hui;dk;	12
+苏暮雨	su;cb; mu;co; yu;ad;	0
+宿傩	su;bb; nuo;rv;	3
+苏容卿	su;cb; rong;bg; qing;pg;	0
+塑水宗	su;nt; shui;ln; zong;bu;	0
+塑心	su;nt; xin;dd;	0
+酸奶罐罐	suan;yw; nai;nn; guan;fv; guan;fv;	0
+酸奶碗	suan;yw; nai;nn; wan;uv;	1
+蒜台	suan;cu; tai;sk;	2
+酸嘢	suan;yw; ye;ky;	15
+碎冰蓝	sui;uu; bing;du; lan;cm;	0
+随申办	sui;eo; shen;ol,yl; ban;lb;	14
+随心推	sui;eo; xin;dd; tui;fv;	30
+岁主	sui;ux; zhu;wt;	0
+索伯	suo;ux; bo;rb;	42
+索博	suo;ux; bo;uc;	7
+梭鱼湾	suo;mw; yu;da; wan;dg;	0
+塔菲	ta;tk; fei;cf;	30
+他们队	ta;ry; men;rm; dui;er;	0
+它真的	ta;bb; zhen;ub; de;bu;	0
+太崩溃了	tai;dd; beng;uo; kui;db; le;al;	11
+抬杆	tai;fk; gan;mg;	13
+太过完美	tai;dd; guo;zc; wan;by; mei;yd;	37
+泰国丸美	tai;iu; guo;ky; wan;jd; mei;yd;	0
+太荒谬	tai;dd; huang;ci; miu;yp;	19
+泰裤辣	tai;iu; ku;pi; la;xu;	0
+泰酷辣	tai;iu; ku;yk; la;xu;	0
+太拉了	tai;dd; la;fl; le;al;	26
+太逆天了	tai;dd; ni;zn; tian;ad; le;al;	31
+太疲惫了	tai;dd; pi;bp; bei;wx; le;al;	18
+太素了	tai;dd; su;fx; le;al;	11
+太有实力	tai;dd; you;uo; shi;bd; li;vp;	1
+太有实力啦	tai;dd; you;uo; shi;bd; li;vp; la;kl;	0
+太有实力了	tai;dd; you;uo; shi;bd; li;vp; le;al;	1
+太炸裂	tai;dd; zha;hv; lie;dy;	5
+澹台烬	tan;dk; tai;sk; jin;hd;	0
+探寻外太空生命	tan;fm; xun;ec; wai;xb; tai;dd; kong;bg; sheng;pf; ming;re;	0
+谭竹	tan;yu; zhu;gg;	0
+躺不平	tang;uk; bu;ab; ping;au;	24
+烫门	tang;dh; men;dv;	3
+唐山宴	tang;gk; shan;kl; yan;bn;	0
+唐尚珺	tang;gk; shang;xk; jun;wk;	136
+桃博	tao;mv; bo;uc;	0
+淘工厂	tao;df; gong;aa; chang;ap;	16
+桃喇嘛	tao;mv; la;kd; ma;km;	0
+桃式	tao;mv; shi;yg;	7
+桃式显现	tao;mv; shi;yg; xian;oy; xian;wj;	0
+淘汰分	tao;df; tai;dt; fen;bd;	0
+淘天	tao;df; tian;ad;	1
+特训岛	te;nc; xun;yi; dao;nu;	4
+提丰	ti;fz; feng;sl,af,al;	49
+提高代谢	ti;fz; gao;wk; dai;ry; xie;yc;	52
+提供情绪价值	ti;fz; gong;rg; qing;xo; xu;so; jia;rj; zhi;rq;	48
+提离职	ti;fz; li;wn; zhi;ev;	195
+提确	ti;fz; que;uy;	0
+提现卡	ti;fz; xian;wj; ka;ub;	2
+体验分	ti;rb; yan;mq; fen;bd;	0
+天崩开局	tian;ad; beng;uo; kai;ac; ju;uk;	6
+天府红	tian;ad; fu;gc; hong;sg;	0
+天府机场	tian;ad; fu;gc; ji;mj; chang;tp;	13
+天府行	tian;ad; fu;gc; xing;rd;	0
+添可	tian;dx; ke;dk;	25
+甜妹儿	tian;ug; mei;nw; er;pv;	0
+天命石	tian;ad; ming;re; shi;ak;	4
+天闪	tian;ad; shan;mr;	3
+天山翠	tian;ad; shan;kl; cui;xu;	0
+天赏石	tian;ad; shang;xb; shi;ak;	0
+天使城	tian;ad; shi;rl; cheng;ti;	12
+天水麻辣烫	tian;ad; shui;ln; ma;gm; la;xu; tang;dh;	0
+天天神券	tian;ad; tian;ad; shen;pu; quan;jd;	6
+甜王	tian;ug; wang;at;	1
+填线	tian;tb; xian;sj;	23
+甜药	tian;ug; yao;cu;	0
+天造	tian;ad; zao;zk;	25
+跳跳豚	tiao;zv; tiao;zv; tun;ou;	0
+挑战做神仙鱼	tiao;fv; zhan;vg; zuo;rw; shen;pu; xian;ru; yu;da;	0
+铁腚	tie;jf; ding;oz;	1
+贴脸开大	tie;bv; lian;oq; kai;ac; da;ar;	3
+铁子	tie;jf; zi;la;	110
+听安	ting;kj; an;bn;	2
+听潮阁	ting;kj; chao;do; ge;mk;	0
+停催	ting;rd; cui;rv;	2
+挺离谱的	ting;fw; li;wn; pu;yo; de;bu;	72
+同担	tong;kk; dan;fd;	29
+童话镇慢动作	tong;ll; hua;yu; zhen;jb; man;xy; dong;yl; zuo;rv;	0
+通天代	tong;zy; tian;ad; dai;ry;	4
+同协	tong;kk; xie;ub;	1
+同谐主	tong;kk; xie;yb; zhu;wt;	0
+偷感好重	tou;rd; gan;wx; hao;nz; zhong;ql;	0
+头脑特工队	tou;dd; nao;ox; te;nc; gong;aa; dui;er;	104
+投一个	tou;fu; yi;aa; ge;rl;	0
+图包	tu;kd; bao;bs;	15
+兔男	tu;dd; nan;tl;	0
+涂山璟	tu;dm; shan;kl; jing;wx;	0
+土松	tu;ua; song;mg;	3
+土土的	tu;ua; tu;ua; de;bu;	56
+团播	tuan;kc; bo;ft;	4
+团洲	tuan;kc; zhou;dv;	0
+推荐官	tui;fv; jian;cz; guan;bl;	13
+推卡	tui;fv; ka;ub;	2
+推理吧	tui;fv; li;wl; ba;kb;	0
+推理本	tui;fv; li;wl; ben;ma;	96
+褪色者	tui;pg; shai;db; zhe;lo;	115
+退一万步讲	tui;zg; yi;aa; wan;av; bu;vu; jiang;yj;	356
+托莉娜	tuo;fq; li;cd; na;ne;	0
+哇啊啊啊	wa;kt; a;kk; a;kk; a;kk;	9
+哇达西	wa;kt; da;zd; xi;ak,wk;	7
+哇噢	wa;kt; o;kd;	10
+外卖柜	wai;xb; mai;ud; gui;mj;	3
+晚安安安	wan;oe; an;bn; an;bn; an;bn;	0
+晚安宝	wan;oe; an;bn; bao;by;	0
+晚安大小姐	wan;oe; an;bn; da;ar; xiao;lb; jie;nq;	0
+完播	wan;by; bo;ft;	31
+玩不了一点	wan;wy; bu;ab; liao;al; yi;aa; dian;vh;	0
+玩蛋仔	wan;wy; dan;zi; zai;rz;	0
+晚到了	wan;oe; dao;gd; le;al;	19
+玩的开心	wan;wy; de;bu; kai;ac; xin;dd;	225
+万粉	wan;av; fen;mf;	172
+宛禾	wan;bv; he;pm;	0
+完结文	wan;by; jie;sk; wen;wx;	14
+万里木兰	wan;av; li;tt; mu;ur; lan;bs;	0
+碗盆批	wan;uv; pen;fm; pi;fb;	1
+万事可期	wan;av; shi;gy; ke;dk; qi;co;	1
+万相之王	wan;av; xiang;mo; zhi;dn; wang;at;	0
+完颜慧德	wan;by; yan;wy; hui;fx; de;rx;	0
+网暴死	wang;kx; bao;ou; si;db;	0
+网感	wang;kx; gan;wx;	86
+网格通	wang;kx; ge;mk; tong;zy;	0
+王赫野	wang;at; he;ii; ye;ly;	1
+王弘毅	wang;at; hong;gs; yi;lu;	0
+网剧错位	wang;kx; ju;ud; cuo;jo; wei;rl;	0
+网恋翻唱	wang;kx; lian;wx; fan;cx; chang;ko;	0
+王橹杰	wang;at; lu;mo; jie;mh;	0
+王牌竞速	wang;at; pai;pu; jing;lx; su;zu;	20
+汪苏泷唱氧气	wang;dw; su;cb; long;dl; chang;ko; yang;qy; qi;pv;	0
+望仙谷	wang;ww; xian;ru; gu;bk;	0
+王一珩	wang;at; yi;aa; heng;wd;	0
+王莺莺	wang;at; ying;cn; ying;cn;	1
+微博秒杀	wei;rj; bo;uc; miao;hu; sha;xm;	0
+维尔茨	wei;sv; er;dx; ci;cq;	8
+维尔汀	wei;sv; er;dx; ting;dd;	0
+微分碎盖	wei;rj; fen;bd; sui;uu; gai;ym;	0
+维和防暴队	wei;sv; he;hk; fang;ef; bao;ou; dui;er;	0
+蔚蓝档案	wei;cc; lan;cm; dang;me; an;bm;	0
+卫鲤	wei;ea; li;yl;	0
+维里奈	wei;sv; li;tt; nai;du;	0
+魏轻	wei;hg; qing;ij;	1
+伪人	wei;rw; ren;pn;	1
+威飒	wei;wn; sa;lf;	3
+维神	wei;sv; shen;pu;	4
+维什戴尔	wei;sv; shen;ru; dai;gg; er;dx;	0
+为什么不虐泉	wei;ld; shen;ru; me;ps; bu;ab; nue;he; quan;bu;	0
+韦驮门	wei;fv; tuo;md; men;dv;	0
+温格高	wen;dm; ge;mk; gao;wk;	0
+问界	wen;mk; jie;tj;	83
+文具多	wen;wx; ju;qb; duo;xx;	3
+稳啦	wen;hx; la;kl;	3
+玟小六	wen;ww; xiao;lb; liu;wb;	0
+纹玉	wen;sw; yu;wd;	6
+翁瓦克	weng;gx; wa;ad; ke;ux,ge;	0
+我不李姐	wo;ga; bu;ab; li;mz; jie;nq;	17
+卧草	wo;ib; cao;cu;	31
+我的阿勒泰	wo;ga; de;bu; a;ek; le;gl; tai;iu;	6
+我服了爸爸	wo;ga; fu;oy; le;al; ba;fb; ba;fb;	0
+我嫉妒了	wo;ga; ji;nu; du;nh; le;al;	2
+我困得要死	wo;ga; kun;km; de;rc; yao;xn; si;db;	3
+我嘞豆	wo;ga; le;kl; dou;ab;	0
+我勒个豆	wo;ga; le;gl; ge;rl; dou;ab;	0
+我嘞个豆	wo;ga; le;kl; ge;rl; dou;ab;	0
+我嘞个雷	wo;ga; le;kl; ge;rl; lei;yt;	0
+我们一起摇太阳	wo;ga; men;rm; yi;aa; qi;tj; yao;ff; tai;dd; yang;eo;	0
+窝囊费	wo;bn; nang;gy; fei;fb;	3
+我跑路了	wo;ga; pao;zb; lu;zk; le;al;	0
+我请问呢	wo;ga; qing;yo; wen;mk; ne;kb;	1
+我趣	wo;ga; qu;ty;	1
+我善	wo;ga; shan;yk;	0
+我上早八	wo;ga; shang;ba; zao;ou; ba;pn;	0
+我生下来就是	wo;ga; sheng;pf; xia;ab; lai;am; jiu;wy; shi;oz;	3
+我同门	wo;ga; tong;kk; men;dv;	0
+我推的孩子	wo;ga; tui;fv; de;bu; hai;zr; zi;la;	0
+我也社恐	wo;ga; ye;vv; she;pt; kong;gx;	0
+我也刷到过	wo;ga; ye;vv; shua;ud; dao;gd; guo;zc;	1
+我已知晓	wo;ga; yi;kv; zhi;uk; xiao;ow;	3
+我罩的	wo;ga; zhao;su; de;bu;	6
+我真笑死	wo;ga; zhen;ub; xiao;vy; si;db;	0
+我真笑死了	wo;ga; zhen;ub; xiao;vy; si;db; le;al;	0
+五费	wu;aw; fei;fb;	40
+五哈	wu;aw; ha;kk;	1
+武汉东	wu;yv; han;dy; dong;ax;	0
+物华弥新	wu;nw; hua;ru; mi;gx; xin;lj;	0
+武魂真身	wu;yv; hun;yg; zhen;ub; shen;zc;	0
+乌克兰契约	wu;pa; ke;ux,ge; lan;bs; qi;fd; yue;su;	0
+武磊两射两传	wu;yv; lei;uu; liang;ar; she;uc; liang;ar; chuan;rv;	0
+无料	wu;ay; liao;md;	30
+五灵王	wu;aw; ling;eh; wang;at;	0
+乌梅汤	wu;pa; mei;mm; tang;dp;	4
+舞萌	wu;pf; meng;co;	17
+无名的人	wu;ay; ming;xk; de;bu; ren;pn;	5
+无名毛利率	wu;ay; ming;xk; mao;pv; li;hd; lv;wu;	0
+唔姆	wu;kk; mu;nm;	11
+婺女洲	wu;mn; nv;va; zhou;dv;	1
+屋企	wu;ut; qi;rv;	9
+无人直播	wu;ay; ren;pn; zhi;uq; bo;ft;	7
+乌萨奇	wu;pa; sa;ci; qi;dk;	0
+五上	wu;aw; shang;ba;	2
+雾神尼	wu;yl; shen;pu; ni;ub;	0
+武士裤	wu;yv; shi;ua; ku;pi;	0
+无双了	wu;ay; shuang;yy; le;al;	0
+五体人	wu;aw; ti;rb; ren;pn;	0
+无妄者	wu;ay; wang;wn; zhe;lo;	0
+呜呜伯	wu;kw; wu;kw; bo;rb;	0
+五夏	wu;aw; xia;bw;	0
+无形之力	wu;ay; xing;kp; zhi;dn; li;vp;	1
+武学助手	wu;yv; xue;xz; zhu;ql; shou;pf;	0
+吴艳妮	wu;kt; yan;fb; ni;nb;	0
+舞阳城	wu;pf; yang;eo; cheng;ti;	5
+乌野	wu;pa; ye;ly;	72
+无语住了	wu;ay; yu;yk; zhu;rv; le;al;	12
+无语子	wu;ay; yu;yk; zi;la;	86
+无职	wu;ay; zhi;ev;	66
+物种多样性	wu;nw; zhong;hv; duo;xx; yang;my; xing;xu;	81
+袭榜	xi;ly; bang;mf;	0
+希格雯	xi;xj; ge;mk; wen;yw;	0
+西谷夕	xi;ak,wk; gu;bk; xi;pd;	3
+惜花芷	xi;xo; hua;cb; zhi;cv;	0
+细糠	xi;st; kang;ml;	23
+西楼儿女	xi;ak,wk; lou;mn; er;pv; nv;va;	0
+西梅干	xi;ak,wk; mei;mm; gan;au;	7
+溪木源	xi;dd; mu;ur; yuan;dx;	1
+锡人	xi;jw; ren;pn;	2
+喜人奇妙夜	xi;tk; ren;pn; qi;dk; miao;nu; ye;ww;	0
+细软塌	xi;st; ruan;iq; ta;tx;	18
+习思想	xi;vd; si;tx; xiang;mx;	0
+稀物集	xi;hj; wu;nw; ji;rm;	0
+希音	xi;xj; yin;lo;	27
+下的大吗	xia;ab; de;bu; da;ar; ma;km;	0
+下的太大了	xia;ab; de;bu; tai;dd; da;ar; le;al;	3
+下地库	xia;ab; di;ty; ku;gi;	11
+下拉如	xia;ab; la;fl; ru;nk;	0
+夏日整活日记	xia;bw; ri;ka; zheng;uv; huo;du; ri;ka; ji;yj;	0
+吓鼠	xia;kx; shu;jv;	0
+吓鼠了	xia;kx; shu;jv; le;al;	0
+夏思凝	xia;bw; si;tx; ning;dz;	0
+虾淘	xia;ix; tao;df;	0
+夏沃蕾	xia;bw; wo;dy; lei;ct;	0
+下午喝	xia;ab; wu;pu; he;kr;	8
+夏萧因	xia;bw; xiao;cb; yin;kd;	0
+下小雨了	xia;ab; xiao;lb; yu;ad; le;al;	0
+夏以昼	xia;bw; yi;lr; zhou;id;	0
+夏油杰	xia;bw; you;dy; jie;mh;	0
+夏予扬	xia;bw; yu;sl; yang;fp;	0
+先爱己	xian;ne; ai;vy; ji;kv;	5
+鲜葱	xian;yy; cong;cx;	0
+先干饭	xian;ne; gan;au; fan;uy;	1
+县公司	xian;qs; gong;bs; si;vk;	0
+先活着	xian;ne; huo;du; zhe;yo;	0
+鲜朗	xian;yy; lang;lo;	0
+现切	xian;wj; qie;qd;	30
+先秦淑女步	xian;ne; qin;ih; shu;dy; nv;va; bu;vu;	0
+咸甜	xian;wk; tian;ug;	128
+线条小狗	xian;sj; tiao;wm; xiao;lb; gou;qj;	0
+线型灯	xian;sj; xing;kt; deng;hd;	6
+显眼包	xian;oy; yan;og; bao;bs;	0
+现眼包	xian;wj; yan;og; bao;bs;	1
+现炸	xian;wj; zha;hv;	40
+香宝宝	xiang;ho; bao;by; bao;by;	0
+香菜面	xiang;ho; cai;cc; mian;ao;	0
+向涵之	xiang;pk; han;du; zhi;dn;	0
+向僵尸开炮	xiang;pk; jiang;rj; shi;kp,vp; kai;ac; pao;hb;	0
+香蕉型	xiang;ho; jiao;ch; xing;kt;	17
+享界	xiang;wz; jie;tj;	0
+相卡	xiang;mo; ka;ub;	0
+相里要	xiang;mo; li;tt; yao;xn;	0
+响铃卷	xiang;kk; ling;js; juan;jv;	1
+相柳黑衣银发	xiang;mo; liu;me; hei;lh; yi;wy; yin;jg; fa;fy;	0
+香柠	xiang;ho; ning;md;	4
+相思共赴	xiang;mo; si;tx; gong;cb; fu;tb;	0
+香缇莫	xiang;ho; ti;sz; mo;cd;	0
+香缇莫唱错词	xiang;ho; ti;sz; mo;cd; chang;ko; cuo;jo; ci;yk;	0
+相信波音	xiang;mo; xin;rk; bo;dp; yin;lo;	0
+向云端	xiang;pk; yun;ag,es; duan;le;	3
+小宝小宝	xiao;lb; bao;by; xiao;lb; bao;by;	0
+小宝子	xiao;lb; bao;by; zi;la;	0
+笑不活	xiao;vy; bu;ab; huo;du;	4
+笑不活了	xiao;vy; bu;ab; huo;du; le;al;	25
+笑发财	xiao;vy; fa;fy; cai;bc;	0
+消费券	xiao;do; fei;fb; quan;jd;	361
+宵宫	xiao;bo; gong;bk;	45
+小孩哥	xiao;lb; hai;zr; ge;kk;	0
+小孩姐	xiao;lb; hai;zr; jie;nq;	0
+萧蘅	xiao;cb; heng;cd;	0
+笑麻了	xiao;vy; ma;gm; le;al;	1
+小芒	xiao;lb; mang;cw;	2
+小米汽车	xiao;lb; mi;bm; qi;dq; che;au;	19
+小米珠	xiao;lb; mi;bm; zhu;ww;	0
+枭起青壤	xiao;nm; qi;tj; qing;fo; rang;tf;	0
+小时达	xiao;lb; shi;oc; da;zd;	0
+小手柄	xiao;lb; shou;pf; bing;mn;	0
+小收收	xiao;lb; shou;jw; shou;jw;	0
+笑鼠	xiao;vy; shu;jv;	1
+笑鼠了	xiao;vy; shu;jv; le;al;	0
+笑鼠我了	xiao;vy; shu;jv; wo;ga; le;al;	0
+笑亖	xiao;vy; si;ee;	0
+小提	xiao;lb; ti;fz;	98
+小甜水	xiao;lb; tian;ug; shui;ln;	68
+小象超市	xiao;lb; xiang;du; chao;tk; shi;wj;	0
+小夭	xiao;lb; yao;pd;	211
+小鱼海棠	xiao;lb; yu;da; hai;dm; tang;xm;	0
+小月卡	xiao;lb; yue;ke; ka;ub;	18
+小折叠	xiao;lb; zhe;fj; die;yq;	0
+邪恶摇粒绒	xie;ye; e;yx; yao;ff; li;ml; rong;su;	0
+邪光斩	xie;ye; guang;xe; zhan;ij;	0
+谢回	xie;yc; hui;kk;	0
+写小作文	xie;by; xiao;lb; zuo;rv; wen;wx;	154
+信不了	xin;rk; bu;ab; liao;al;	0
+心超	xin;dd; chao;tk;	43
+芯核	xin;cx; he;mr;	1
+心患	xin;dd; huan;ix;	1
+辛吉飞	xin;lu; ji;tk; fei;vd;	4
+辛纳	xin;lu; na;sn;	32
+新男主	xin;lj; nan;tl; zhu;wt;	0
+新内核	xin;lj; nei;kr; he;mr;	8
+信念感	xin;rk; nian;rx; gan;wx;	105
+新肉鸽	xin;lj; rou;nr; ge;rn;	0
+新赛年	xin;lj; sai;bb; nian;pf;	0
+新深渊	xin;lj; shen;dm; yuan;dl;	0
+新手保护期	xin;lj; shou;pf; bao;rm; hu;fh; qi;co;	8
+新胎	xin;lj; tai;ok;	72
+新亚强	xin;lj; ya;ay; qiang;gi;	0
+新质生产力	xin;lj; zhi;ib; sheng;pf; chan;wi; li;vp;	0
+新主线	xin;lj; zhu;wt; xian;sj;	11
+薪资结构	xin;cj; zi;db; jie;sk; gou;mg;	0
+行的嘞	xing;rd; de;bu; le;kl;	0
+幸福上了	xing;tg; fu;pt; shang;ba; le;al;	0
+型格	xing;kt; ge;mk;	27
+星光卡	xing;ou; guang;xe; ka;ub;	0
+星核	xing;ou; he;mr;	82
+星核猎手	xing;ou; he;mr; lie;qo; shou;pf;	1
+星绘	xing;ou; hui;sy;	0
+星见雅	xing;ou; jian;ke; ya;yv;	0
+星琼	xing;ou; qiong;wx;	0
+星闪	xing;ou; shan;mr;	2
+星声	xing;ou; sheng;tu;	3
+星锑	xing;ou; ti;jd;	0
+星野爱	xing;ou; ye;ly; ai;vy;	0
+星之破晓	xing;ou; zhi;dn; po;up; xiao;ow;	0
+杏子灰	xing;mk; zi;la; hui;uh;	1
+休二	xiu;rm; er;aa;	22
+修勾	xiu;rp; gou;bs;	12
+修狗	xiu;rp; gou;qj;	6
+许府牛	xu;yw; fu;gc; niu;pu;	0
+虚构叙事	xu;hy; gou;mg; xu;ry; shi;gy;	1
+许钧	xu;yw; jun;jy;	36
+虚恋	xu;hy; lian;wx;	0
+徐欧	xu;rm; ou;qq;	0
+徐神	xu;rm; shen;pu;	1
+蓄意战败	xu;ct; yi;lx; zhan;vg; bai;bw;	0
+炫饭	xuan;hx; fan;uy;	4
+玄喵	xuan;wy; miao;kt;	0
+炫完	xuan;hx; wan;by;	8
+炫我嘴里	xuan;hx; wo;ga; zui;ky; li;tt;	1
+薛芳菲	xue;cx; fang;cf; fei;cf;	0
+雪憨憨	xue;ye; han;ex; han;ex;	0
+削韧	xue;xd; ren;wr;	79
+雪王	xue;ye; wang;at;	65
+寻道大千	xun;ec; dao;zz; da;ar; qian;pu;	0
+训练篇	xun;yi; lian;sd; pian;vc;	0
+巡猎	xun;zv; lie;qo;	2
+鸦哥	ya;yn; ge;kk;	1
+亚海悬城	ya;ay; hai;dm; xuan;qx; cheng;ti;	0
+亚刻	ya;ay; ke;wd;	0
+鸭嘴钳	ya;jn; zui;ky; qian;jg;	2
+厌蠢症	yan;iq; chun;ii; zheng;bv;	2
+烟绯	yan;hy; fei;sf;	10
+验货宝	yan;mq; huo;rb; bao;by;	6
+烟卡	yan;hy; ka;ub;	0
+眼泪女王	yan;og; lei;do; nv;va; wang;at;	0
+彦卿	yan;wp; qing;pg;	4
+验券	yan;mq; quan;jd;	3
+衍天	yan;rd; tian;ad;	1
+颜心记	yan;wy; xin;dd; ji;yj;	0
+彦子	yan;wp; zi;la;	1
+央国企	yang;kr; guo;ky; qi;rv;	20
+杨涵博	yang;mp; han;du; bo;uc;	0
+央媒	yang;kr; mei;nm;	75
+秧秧	yang;hy; yang;hy;	1
+要帮忙吗	yao;xn; bang;fj; mang;xw; ma;km;	3
+妖护使	yao;ny; hu;fh; shi;rl;	0
+夭璟	yao;pd; jing;wx;	0
+夭柳	yao;pd; liu;me;	0
+摇奶茶	yao;ff; nai;nn; cha;cm;	4
+摇奶器	yao;ff; nai;nn; qi;kk;	0
+邀评	yao;zw; ping;yp;	3
+摇骰子	yao;ff; tou;gu; zi;la;	44
+要下大雨了	yao;xn; xia;ab; da;ar; yu;ad; le;al;	5
+瑶一瑶	yao;wf; yi;aa; yao;wf;	0
+药宗	yao;cu; zong;bu;	3
+液断	ye;dw; duan;vj;	0
+夜兰	ye;ww; lan;bs;	97
+也流口水	ye;vv; liu;di; kou;la; shui;ln;	0
+椰乳	ye;me; ru;vv;	12
+叶十七	ye;ku; shi;al; qi;av;	0
+叶瑄	ye;ku; xuan;wd;	16
+椰椰	ye;me; ye;me;	6
+耶咦	ye;ee; yi;ky;	1
+伊安珊	yi;ry,rp; an;bn; shan;wc;	0
+一城水墨丹青	yi;aa; cheng;ti; shui;ln; mo;lt; dan;kd; qing;fo;	0
+已吃	yi;kv; chi;kv;	0
+已打印	yi;kv; da;fd; yin;pe;	0
+一但	yi;aa; dan;rd;	0
+一耽	yi;aa; dan;ee;	0
+一单一组	yi;aa; dan;bu; yi;aa; zu;sq;	0
+异德	yi;sc; de;rx;	6
+一点萤光堪比月	yi;aa; dian;vh; ying;ci; guang;xe; kan;tb; bi;bb; yue;ke;	0
+已调	yi;kv; diao;yk;	5
+一顿输出	yi;aa; dun;ty; shu;id; chu;uu;	44
+以燔燎铸名	yi;lr; fan;ht; liao;hx; zhu;jc; ming;xk;	0
+一份一段	yi;aa; fen;rf; yi;aa; duan;pu;	0
+一扶	yi;aa; fu;ff;	10
+异格	yi;sc; ge;mk;	8
+乙骨	yi;vv; gu;go;	0
+乙骨忧太	yi;vv; gu;go; you;xy; tai;dd;	0
+已过万重山	yi;kv; guo;zc; wan;av; chong;ql; shan;kl;	3
+遗憾离场	yi;zb; han;xx; li;wn; chang;tp;	13
+一号链接	yi;aa; hao;kk; lian;ji; jie;fn;	0
+已核销	yi;kv; he;mr; xiao;jo;	2
+异画师	yi;sc; hua;at; shi;lj;	0
+一季苏州烟雨	yi;aa; ji;hz; su;cb; zhou;dl; yan;hy; yu;ad;	0
+一键毕业	yi;aa; jian;jy; bi;bu; ye;la;	0
+一键连招	yi;aa; jian;jy; lian;zi; zhao;fk;	5
+一键卖鱼	yi;aa; jian;jy; mai;ud; yu;da;	0
+已接到	yi;kv; jie;fn; dao;gd;	14
+壹决	yi;tb; jue;dg;	2
+已老实	yi;kv; lao;lb; shi;bd;	0
+已老实求放过	yi;kv; lao;lb; shi;bd; qiu;au,ad; fang;fw; guo;zc;	0
+一力辽	yi;aa; li;vp; liao;zl;	6
+意满离	yi;lx; man;dl; li;wn;	0
+一摸一样的	yi;aa; mo;fd; yi;aa; yang;my; de;bu;	122
+奕派	yi;wd; pai;dy;	0
+已拍加急	yi;kv; pai;fb; jia;lk; ji;dx;	0
+已配	yi;kv; pei;yj;	2
+遗器	yi;zb; qi;kk;	0
+异人之下	yi;sc; ren;pn; zhi;dn; xia;ab;	0
+以闪	yi;lr; shan;mr;	1
+一身反骨	yi;aa; shen;zc; fan;iy; gu;go;	8
+以身入局	yi;lr; shen;zc; ru;pn; ju;uk;	0
+异世相遇	yi;sc; shi;cv; xiang;mo; yu;zd;	5
+异兽迷城	yi;sc; shou;bk; mi;zm; cheng;ti;	0
+伊索尔德	yi;ry,rp; suo;ux; er;dx; de;rx;	73
+已退房	yi;kv; tui;zg; fang;hf;	0
+依托答辩	yi;ry; tuo;fq; da;vk; bian;xy;	49
+异网	yi;sc; wang;kx;	2
+已畏惧	yi;kv; wei;ty; ju;xb;	0
+疑问型	yi;bz; wen;mk; xing;kt;	1
+一卸	yi;aa; xie;ve;	12
+移形	yi;hx; xing;kp;	12
+一绪	yi;aa; xu;so;	6
+已验	yi;kv; yan;mq;	2
+易遇	yi;ow; yu;zd;	0
+一元一串	yi;aa; yuan;aw; yi;aa; chuan;kl,vv;	1
+一志	yi;aa; zhi;tx;	23
+尹净汉	yin;ep; jing;dy; han;dy;	2
+音驹	yin;lo; ju;mj;	9
+吟霖	yin;kv; lin;ym;	0
+银门	yin;jg; men;dv;	5
+音擎	yin;lo; qing;cu;	0
+隐世修所	yin;ex; shi;cv; xiu;rp; suo;hj;	0
+因为他善	yin;kd; wei;ld; ta;ry; shan;yk;	1
+阴阳你	yin;eo; yang;eo; ni;rx;	0
+饮月	yin;uq; yue;ke;	1
+银枝	yin;jg; zhi;mv;	0
+音综	yin;lo; zong;su;	206
+应该没啥问题	ying;ga; gai;yr; mei;du; sha;kg; wen;mk; ti;oy;	74
+萤火突击	ying;ci; huo;br,rb; tu;bq; ji;fk;	0
+硬控我	ying;ug; kong;fg; wo;ga;	0
+影日	ying;op; ri;ka;	2
+樱桃琥珀	ying;mn; tao;mv; hu;wj; po;wb;	0
+应援扇	ying;ga; yuan;fy; shan;hx;	0
+永不消逝的电波	yong;du; bu;ab; xiao;do; shi;zj; de;bu; dian;ov,yv; bo;dp;	9
+勇敢牛牛	yong;sl; gan;ew; niu;pu; niu;pu;	17
+勇敢一次	yong;sl; gan;ew; yi;aa; ci;dq;	14
+永控	yong;du; kong;fg;	1
+泳者之心	yong;dy; zhe;lo; zhi;dn; xin;dd;	0
+幽暗岛	you;uy; an;oo; dao;nu;	0
+尤贝尔	you;yd; bei;kr; er;dx;	4
+优萃	you;ry; cui;cu;	2
+有大病	you;uo; da;ar; bing;bn;	0
+油电混	you;dy; dian;ov,yv; hun;db;	8
+有个小卖部	you;uo; ge;rl; xiao;lb; mai;ud; bu;le;	6
+祐禾	you;pk; he;pm;	0
+油混	you;dy; hun;db;	34
+优师	you;ry; shi;lj;	47
+幼态脸	you;yl; tai;tx; lian;oq;	4
+游戏搭子	you;dz; xi;yg; da;fk; zi;la;	1
+游戏明星计划	you;dz; xi;yg; ming;oo; xing;ou; ji;yu; hua;gd;	0
+有效粉	you;uo; xiao;ww; fen;mf;	0
+又幸福了	you;vn; xing;tg; fu;pt; le;al;	0
+又淹了	you;vn; yan;dd; le;al;	0
+有医保	you;uo; yi;ku; bao;rm;	0
+优营	you;ry; ying;ck;	32
+幽影城	you;uy; ying;op; cheng;ti;	0
+幽影树	you;uy; ying;op; shu;mc;	0
+有逾期	you;uo; yu;zd; qi;co;	0
+柚子汁	you;my; zi;la; zhi;du;	3
+语擦	yu;yk; ca;fu;	3
+预充	yu;yy; chong;wy;	16
+预定单	yu;yy; ding;bz; dan;bu;	9
+与凤行	yu;va; feng;jy; xing;rd;	0
+玉骨遥	yu;wd; gu;go; yao;zf;	0
+玉华染	yu;wd; hua;ru; ran;dm;	0
+育辉	yu;wo; hui;gi;	1
+与辉同行	yu;va; hui;gi; tong;kk; hang;rd;	0
+宇将军	yu;by; jiang;lc; jun;bi;	11
+雨具先去	yu;ad; ju;qb; xian;ne; qu;ts;	14
+预瞄	yu;yy; miao;ot;	249
+予你	yu;sl; ni;rx;	51
+于适	yu;au; shi;zu;	0
+欲言难止	yu;gq; yan;wk; nan;yv; zhi;lb,la,ba;	0
+语音厅	yu;yk; yin;lo; ting;id;	0
+语音转文字	yu;yk; yin;lo; zhuan;iv; wen;wx; zi;bz;	95
+芋圆葡萄	yu;cy; yuan;kb; pu;cf; tao;cf;	0
+预制菜	yu;yy; zhi;nd; cai;cc;	136
+豫州行	yu;yu; zhou;dl; xing;rd;	0
+预组	yu;yy; zu;sq;	19
+远单	yuan;zy; dan;bu;	5
+源工重镇	yuan;dx; gong;aa; zhong;ql; zhen;jb;	0
+袁基	yuan;ty; ji;ct;	0
+元流之子	yuan;aw; liu;di; zhi;dn; zi;la;	0
+源麦甜	yuan;dx; mai;fw; tian;ug;	0
+元梦	yuan;aw; meng;mx;	0
+元梦之星	yuan;aw; meng;mx; zhi;dn; xing;ou;	0
+原木风	yuan;ix; mu;ur; feng;jx;	39
+院人	yuan;ey; ren;pn;	0
+猿神	yuan;qy; shen;pu;	3
+原神的	yuan;ix; shen;pu; de;bu;	0
+原神二创	yuan;ix; shen;pu; er;aa; chuang;rd;	3
+原神火神首曝	yuan;ix; shen;pu; huo;br,rb; shen;pu; shou;bz; bao;ou;	0
+原神肯德基	yuan;ix; shen;pu; ken;vo; de;rx; ji;ct;	1
+原神纳塔全员	yuan;ix; shen;pu; na;sn; ta;tk; quan;rw; yuan;kb;	0
+原生家庭图鉴	yuan;ix; sheng;pf; jia;bu; ting;gw; tu;kd; jian;lj;	0
+渊武	yuan;dl; wu;yv;	0
+原箱	yuan;ix; xiang;vo;	12
+鸳鸯戏	yuan;xn; yang;yn; xi;yg;	0
+愿与愁	yuan;ix; yu;va; chou;hx;	0
+园宅币	yuan;ky; zhai;bq; bi;pj;	0
+阅档	yue;mx; dang;me;	7
+约尔	yue;su; er;dx;	105
+粤居码	yue;pk; ju;ug; ma;um;	0
+月壤	yue;ke; rang;tf;	471
+悦鲜活	yue;xx; xian;yy; huo;du;	0
+悦也	yue;xx; ye;vv;	11
+粤政易	yue;pk; zheng;vw; yi;ow;	0
+约妆	yue;su; zhuang;ln;	0
+云边的	yun;ag,es; bian;zl; de;bu;	0
+云边有个	yun;ag,es; bian;zl; you;uo; ge;rl;	0
+云合	yun;ag,es; he;rk;	8
+云堇	yun;ag,es; jin;cw;	28
+云璃	yun;ag,es; li;wn;	54
+云玩	yun;ag,es; wan;wy;	46
+云缨	yun;ag,es; ying;sn;	1
+杂交版	za;jm; jiao;wf; ban;py;	0
+咋解决的	za;kv; jie;dn; jue;dg; de;bu;	3
+在高铁上	zai;ut; gao;wk; tie;jf; shang;ba;	0
+再会长江	zai;ar; hui;ry; chang;pn; jiang;dg;	0
+在院	zai;ut; yuan;ey;	6
+早六	zao;ou; liu;wb;	2
+早七	zao;ou; qi;av;	21
+早上坏	zao;ou; shang;ba; huai;tb;	0
+早十	zao;ou; shi;al;	9
+泽禹	ze;df; yu;pd;	10
+啫啫煲	ze;ko; ze;ko; bao;rh;	12
+贼离谱	zei;bu; li;wn; pu;yo;	3
+扎完了	zha;fv; wan;by; le;al;	3
+斋宫宗	zhai;we; gong;bk; zong;bu;	0
+蘸豆	zhan;ch; dou;ab;	0
+战斗爽	zhan;vg; dou;ud; shuang;dx;	0
+战国袍	zhan;vg; guo;ky; pao;pb;	0
+战灰	zhan;vg; hui;uh;	46
+战至巅峰	zhan;vg; zhi;gt; dian;uy; feng;uf;	1
+张百乔	zhang;gi; bai;ab; qiao;yl;	0
+涨分	zhang;di; fen;bd;	80
+张桂源	zhang;gi; gui;mt; yuan;dx;	0
+章昊	zhang;lu; hao;ot;	1
+张闿	zhang;gi; kai;mj;	2
+张凌赫赵今麦	zhang;gi; ling;dw; he;ii; zhao;tx; jin;rv; mai;fw;	0
+账清	zhang;bi; qing;do;	1
+涨球	zhang;di; qiu;wq;	111
+张天赋	zhang;gi; tian;ad; fu;bv;	0
+掌瓦	zhang;xu; wa;ad;	0
+张万森	zhang;gi; wan;av; sen;mm;	0
+张晚意	zhang;gi; wan;oe; yi;lx;	9
+张星特	zhang;gi; xing;ou; te;nc;	1
+张奕然	zhang;gi; yi;wd; ran;xh;	0
+找宝箱	zhao;fg; bao;by; xiang;vo;	14
+找搭子	zhao;fg; da;fk; zi;la;	2
+找领养	zhao;fg; ling;ry; yang;yl;	7
+招吗	zhao;fk; ma;km;	0
+赵小童	zhao;tx; xiao;lb; tong;ll;	0
+朝阳站	zhao;uo; yang;eo; zhan;lv;	2
+这才是真实拍	zhe;zw; cai;up; shi;oz; zhen;ub; shi;bd; pai;fb;	0
+折分	zhe;fj; fen;bd;	5
+这个赛道	zhe;zw; ge;rl; sai;bb; dao;zz;	0
+这很难评	zhe;zw; hen;rg; nan;yv; ping;yp;	2
+这么抽象	zhe;zw; me;ps; chou;fy; xiang;du;	0
+这么卷	zhe;zw; me;ps; juan;jv;	0
+这么有实力	zhe;zw; me;ps; you;uo; shi;bd; li;vp;	3
+浙政钉	zhe;dj; zheng;vw; ding;jd;	0
+折纸小鸟	zhe;fj; zhi;su; xiao;lb; niao;na;	0
+真抽象	zhen;ub; chou;fy; xiang;du;	2
+振刀	zhen;fi; dao;vp;	18
+真的会写	zhen;ub; de;bu; hui;ry; xie;by;	2
+真嘟假嘟	zhen;ub; du;ke; jia;ry; du;ke;	0
+真卷	zhen;ub; juan;jv;	14
+真理之下	zhen;ub; li;wl; zhi;dn; xia;ab;	0
+真逆天	zhen;ub; ni;zn; tian;ad;	1
+真无敌了	zhen;ub; wu;ay; di;uw; le;al;	0
+真有实力	zhen;ub; you;uo; shi;bd; li;vp;	16
+赈灾粮	zhen;bi; zai;bh; liang;ml;	26
+整板	zheng;uv; ban;my;	67
+整顿职场	zheng;uv; dun;ty; zhi;ev; chang;tp;	19
+正肩	zheng;av; jian;ho;	6
+整懵了	zheng;uv; meng;xo; le;al;	61
+整破防	zheng;uv; po;up; fang;ef;	3
+征神	zheng;rv; shen;pu;	4
+睁眼看世界	zheng;oy; yan;og; kan;uo; shi;cv; jie;tj;	67
+制暴	zhi;nd; bao;ou;	3
+直播时	zhi;uq; bo;ft; shi;oc;	0
+职场探索	zhi;ev; chang;tp; tan;fm; suo;ux;	0
+知到	zhi;uk; dao;gd;	50
+至冬	zhi;gt; dong;wd;	27
+智恩涵	zhi;uo; en;yx; han;du;	0
+支付宝碰一下	zhi;uy; fu;rc; bao;by; peng;uy; yi;aa; xia;ab;	0
+智己	zhi;uo; ji;kv;	51
+智驾	zhi;uo; jia;lm;	66
+职教高考	zhi;ev; jiao;lw; gao;wk; kao;lk;	0
+智界	zhi;uo; jie;tj;	0
+之了	zhi;dn; le;al;	0
+直面屏	zhi;uq; mian;ao; ping;uk;	17
+知妙	zhi;uk; miao;nu;	0
+芝小官	zhi;cv; xiao;lb; guan;bl;	0
+指性	zhi;fo; xing;xu;	3
+职业间歇假	zhi;ev; ye;la; jian;mo; xie;oq; jia;ry;	0
+挚缘	zhi;fu; yuan;su;	0
+制造焦虑	zhi;nd; zao;zk; jiao;rh; lv;hx;	122
+中餐厅杀青	zhong;kl; can;dg; ting;id; sha;xm; qing;fo;	0
+中古店	zhong;kl; gu;uk; dian;gv;	26
+中华娘	zhong;kl; hua;ru; niang;nl;	2
+种门	zhong;hv; men;dv;	6
+中视频	zhong;kl; shi;pj; pin;vy;	0
+中虾	zhong;kl; xia;ix;	0
+终于放下了	zhong;sd; yu;au; fang;fw; xia;ab; le;al;	64
+周处除三害	zhou;kk; chu;wb; chu;em; san;ae; hai;bk;	8
+咒回	zhou;kj; hui;kk;	9
+周深起名天才	zhou;kk; shen;dm; qi;tj; ming;xk; tian;ad; cai;up;	0
+周深新歌缝合	zhou;kk; shen;dm; xin;lj; ge;kq; feng;sf; he;rk;	0
+周深演唱会	zhou;kk; shen;dm; yan;db; chang;ko; hui;ry;	4
+周生如故	zhou;kk; sheng;pf; ru;nk; gu;gw;	13
+周校	zhou;kk; xiao;mf;	4
+主包	zhu;wt; bao;bs;	30
+助播	zhu;ql; bo;ft;	9
+主打陪伴	zhu;wt; da;fd; pei;ek; ban;rb;	3
+朱富贵	zhu;pw; fu;bt; gui;vb;	2
+朱光玉	zhu;pw; guang;xe; yu;wd;	0
+铸牢	zhu;jc; lao;bn;	12
+主纱	zhu;wt; sha;su;	4
+主套	zhu;wt; tao;dg;	1
+逐夏	zhu;zu; xia;bw;	1
+朱鸢	zhu;pw; yuan;yn;	1
+抓大鹅	zhua;fv; da;ar; e;wn;	0
+抓灵兽	zhua;fv; ling;eh; shou;bk;	0
+抓娃娃点映	zhua;fv; wa;nt; wa;nt; dian;vh; ying;oy;	0
+专精装	zhuan;ts; jing;mo; zhuang;ly;	1
+专卡	zhuan;ts; ka;ub;	5
+专培	zhuan;ts; pei;tk;	39
+转融券	zhuan;iv; rong;gi; quan;jd;	14
+转融通	zhuan;iv; rong;gi; tong;zy;	30
+专项附加扣除	zhuan;ts; xiang;gy; fu;ec; jia;lk; kou;fk; chu;em;	788
+装到了	zhuang;ly; dao;gd; le;al;	0
+庄国栋	zhuang;gt; guo;ky; dong;md;	0
+妆教	zhuang;ln; jiao;lw;	3
+妆造	zhuang;ln; zao;zk;	105
+壮壮妈	zhuang;lt; zhuang;lt; ma;nm;	2
+追击队	zhui;zl; ji;fk; dui;er;	0
+卓傲	zhuo;bu; ao;rw;	0
+卓耀	zhuo;bu; yao;gv;	0
+紫盖	zi;vx; gai;ym;	7
+紫狗	zi;vx; gou;qj;	0
+自己调	zi;po; ji;kv; tiao;yk;	0
+自摸哥	zi;po; mo;fd; ge;kk;	0
+自染	zi;po; ran;dm;	1
+自然的仙境	zi;po; ran;xh; de;bu; xian;ru; jing;te;	0
+自然流	zi;po; ran;xh; liu;di;	0
+梓行点	zi;mx; xing;rd; dian;vh;	0
+自选卡	zi;po; xuan;ze; ka;ub;	0
+自印	zi;po; yin;pe;	8
+紫原	zi;vx; yuan;ix;	0
+自愿赠与	zi;po; yuan;ix; zeng;bo; yu;va;	4
+自榨油	zi;po; zha;mv; you;dy;	9
+总力战	zong;bx; li;vp; zhan;vg;	1
+走格子	zou;tz; ge;mk; zi;la;	41
+揍哭	zou;ft; ku;kq;	9
+罪宝	zui;sf; bao;by;	0
+最抽象	zui;oy; chou;fy; xiang;du;	0
+最离谱的	zui;oy; li;wn; pu;yo; de;bu;	351
+最强博主	zui;oy; qiang;gi; bo;uc; zhu;wt;	0
+尊嘟	zun;bc; du;ke;	0
+尊嘟假嘟	zun;bc; du;ke; jia;ry; du;ke;	0
+尊嘟吗	zun;bc; du;ke; ma;km;	0
+座垫	zuo;gr; dian;ft;	248
+左奇函	zuo;ug; qi;dk; han;ku;	0
+坐滩	zuo;tr; tan;dv;	0

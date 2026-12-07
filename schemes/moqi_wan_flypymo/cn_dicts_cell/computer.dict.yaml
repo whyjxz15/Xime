@@ -1,0 +1,44 @@
+# Rime dictionary
+# encoding: utf-8
+# 计算机 互联网相关
+#
+---
+name: computer
+version: "2024-07-19"
+sort: by_weight
+...
+入参	ru;pn; can;sp;	50
+出参	chu;uu; can;sp;	10
+强依赖	qiang;gi; yi;ry; lai;ub;	26
+弱依赖	ruo;gg; yi;ry; lai;ub;	4
+发版	fa;fy; ban;py;	109
+竞业	jing;lx; ye;la;	191
+父级目录	fu;bx; ji;sj; mu;ke; lu;eu;	0
+会邀	hui;ry; yao;zw;	0
+主域名	zhu;wt; yu;ta; ming;xk;	21
+训练集	xun;yi; lian;sd; ji;rm;	1
+测试集	ce;dd; shi;yg; ji;rm;	1
+特判	te;nc; pan;bd;	4
+限频	xian;eg; pin;vy;	7
+系统会话	xi;px; tong;sy; hui;ry; hua;yu;	1
+编程计划	bian;sc; cheng;hw; ji;yu; hua;gd;	1
+项目级	xiang;gy; mu;ke; ji;sj;	1
+议价文件	yi;yy; jia;rj; wen;wx; jian;rn;	1
+废标	fei;gy; biao;mu;	15
+必传	bi;xp; chuan;rv;	50
+智谱	zhi;uo; pu;yo;	50
+深度求索	shen;dm; du;gy; qiu;au,ad; suo;ux;	50
+科大讯飞	ke;hd; da;ar; xun;yu; fei;vd;	50
+百川智能	bai;ab; chuan;pl; zhi;uo; neng;sb;	50
+零一万物	ling;ys; yi;aa; wan;av; wu;nw;	30
+阶跃星辰	jie;ej; yue;zy; xing;ou; chen;iy;	30
+面壁智能	mian;ao; bi;ut; zhi;uo; neng;sb;	20
+生数科技	sheng;pf; shu;mw; ke;hd; ji;fv;	20
+旷视科技	kuang;og; shi;pj; ke;hd; ji;fv;	50
+商汤科技	shang;wk; tang;dp; ke;hd; ji;fv;	50
+拓竹	tuo;fu; zhu;gg;	50
+世界书	shi;cv; jie;tj; shu;vd;	30
+全站加速	quan;rw; zhan;lv; jia;lk; su;zu;	0
+全站客户端	quan;rw; zhan;lv; ke;bk; hu;du; duan;le;	0
+全站导航	quan;rw; zhan;lv; dao;sc; hang;vj;	0
+源站	yuan;dx; zhan;lv;	20

@@ -1,0 +1,41 @@
+# Rime dictionary
+# encoding: utf-8
+# https://github.com/gaboolic/rime-shuangpin-fuzhuma
+# 墨奇音形词库 —— moqi_lite 精简版
+#
+# 与完整版的差别：
+#   * 只保留 双拼(拼音) + 墨奇辅助码 两个字段（原版每字携带 8 套辅助码）
+#   * 词库按使用场景裁剪：日常/IT/地理/诗词/长词，去掉围棋、药名、菜名等
+#   * 条数与体积约为完整版的 40% / 12%，输入行为不变
+#
+# 部署位置：%APPDATA%\Xime\rime  (Android/Xime)
+
+---
+name: moqi_wan.extended
+version: "2026.10.22"
+sort: by_weight
+use_preset_vocabulary: false
+
+import_tables:
+  # 字表（单字，辅助码全保留）
+  - cn_dicts/8105
+  - cn_dicts/41448
+
+  # 核心词库
+  - cn_dicts/base
+  - cn_dicts/ext
+  - cn_dicts/others
+
+  # 常用扩展
+  - cn_dicts_common/user
+
+  # 细胞词库（按需保留）
+  - cn_dicts_cell/exthot          # 热词
+  - cn_dicts_cell/idiom           # 成语
+  - cn_dicts_cell/literature      # 文学 / 诗词用词
+  - cn_dicts_cell/luna_pinyin.poetry  # 古诗文
+  - cn_dicts_cell/luna_pinyin.place   # 地名
+  - cn_dicts_cell/computer        # 计算机
+  - cn_dicts_cell/inputmethod     # 输入法术语
+  - cn_dicts_cell/composite       # 长词
+...

@@ -1,0 +1,132 @@
+# Rime dictionary
+# encoding: utf-8
+# 输入法相关
+#
+---
+name: inputmethod
+version: "2024-07-13"
+sort: by_weight
+...
+打词	da;fd; ci;yk;	0
+朙月拼音	ming;ko; yue;ke; pin;fk; yin;lo;	2
+墨奇音形	mo;lt; qi;dk; yin;lo; xing;kp;	0
+伽布里克	ga;rk; bu;uj; li;tt; ke;ux,ge;	0
+墨奇音形的作者是伽布里克	mo;lt; qi;dk; yin;lo; xing;kp; de;bu; zuo;rv; zhe;lo; shi;oz; ga;rk; bu;uj; li;tt; ke;ux,ge;	0
+墨奇输入法	mo;lt; qi;dk; shu;id; ru;pn; fa;dq;	0
+爱次漏的小栏还	ai;vy; ci;dq; lou;dy; de;bu; xiao;lb; lan;ml; hai;zb;	0
+白霜词库	bai;po; shuang;yo; ci;yk; ku;gi;	0
+白霜拼音	bai;po; shuang;yo; pin;fk; yin;lo;	0
+白霜拼音的作者是伽布里克	bai;po; shuang;yo; pin;fk; yin;lo; de;bu; zuo;rv; zhe;lo; shi;oz; ga;rk; bu;uj; li;tt; ke;ux,ge;	0
+雾凇词库	wu;yl; song;dg; ci;yk; ku;gi;	0
+雾凇拼音	wu;yl; song;dg; pin;fk; yin;lo;	0
+大竹	da;ar; zhu;gg;	37
+聆竹听风	ling;es; zhu;gg; ting;kj; feng;jx;	0
+魔然	mo;gg; ran;xh;	0
+雾凇鹤	wu;yl; song;dg; he;bn;	0
+小鹤音形	xiao;lb; he;bn; yin;lo; xing;kp;	0
+小鹤音形作者是何海峰	xiao;lb; he;bn; yin;lo; xing;kp; zuo;rv; zhe;lo; shi;oz; he;rk; hai;dm; feng;uf;	0
+哲豆音形	zhe;fk; dou;ab; yin;lo; xing;kp;	0
+鹤形	he;bn; xing;kp;	10
+雾凇自然	wu;yl; song;dg; zi;po; ran;xh;	0
+墨奇	mo;lt; qi;dk;	0
+墨奇码	mo;lt; qi;dk; ma;um;	0
+汉心码	han;dy; xin;dd; ma;um;	0
+汉心码作者晡时之光	han;dy; xin;dd; ma;um; zuo;rv; zhe;lo; bu;of; shi;oc; zhi;dn; guang;xe;	0
+天码	tian;ad; ma;um;	1
+天码输入法的作者是宋天	tian;ad; ma;um; shu;id; ru;pn; fa;dq; de;bu; zuo;rv; zhe;lo; shi;oz; song;bm; tian;ad;	0
+易学码	yi;ow; xue;xz; ma;um;	0
+墨奇辅助码	mo;lt; qi;dk; fu;if; zhu;ql; ma;um;	0
+矧码	shen;ul; ma;um;	0
+空明码	kong;bg; ming;oo; ma;um;	0
+并击	bing;bk; ji;fk;	10
+星空键道	xing;ou; kong;bg; jian;jy; dao;zz;	0
+星猫键道	xing;ou; mao;qt; jian;jy; dao;zz;	0
+天行键	tian;ad; xing;rd; jian;jy;	0
+灵形速影	ling;eh; xing;kp; su;zu; ying;op;	0
+飞码	fei;vd; ma;um;	1
+字源	zi;bz; yuan;dx;	87
+虎鹤	hu;hj; he;bn;	18
+鹤虎	he;bn; hu;hj;	0
+龙码	long;yp; ma;um;	0
+猫码	mao;qt; ma;um;	0
+声笔	sheng;tu; bi;vm;	0
+声笔输入法	sheng;tu; bi;vm; shu;id; ru;pn; fa;dq;	0
+声笔输入法作者戴石麟	sheng;tu; bi;vm; shu;id; ru;pn; fa;dq; zuo;rv; zhe;lo; dai;gg; shi;ak; lin;lf;	0
+戴石麟	dai;gg; shi;ak; lin;lf;	0
+声笔飞码	sheng;tu; bi;vm; fei;vd; ma;um;	0
+跟打器	gen;zg; da;fd; qi;kk;	0
+极速跟打器	ji;mj,mn; su;zu; gen;zg; da;fd; qi;kk;	0
+木易跟打器	mu;ur; yi;ow; gen;zg; da;fd; qi;kk;	0
+出简让全	chu;uu; jian;vo; rang;yu; quan;rw;	0
+出简无全	chu;uu; jian;vo; wu;ay; quan;rw;	0
+无简无全	wu;ay; jian;vo; wu;ay; quan;rw;	0
+以词定字	yi;lr; ci;yk; ding;bz; zi;bz;	0
+容错码	rong;bg; cuo;jo; ma;um;	0
+无理码	wu;ay; li;wl; ma;um;	1
+有理码	you;uo; li;wl; ma;um;	0
+随心码	sui;eo; xin;dd; ma;um;	0
+标顶	biao;mu; ding;dy;	0
+顶功	ding;dy; gong;gl;	0
+前两码	qian;bd; liang;ar; ma;um;	2
+后两码	hou;ik; liang;ar; ma;um;	0
+首形	shou;bz; xing;kp;	0
+末形	mo;am; xing;kp;	0
+顶屏	ding;dy; ping;uk;	0
+飞键	fei;vd; jian;jy;	0
+主翻译器	zhu;wt; fan;cx; yi;yf; qi;kk;	0
+五笔输入法作者是王永民	wu;aw; bi;vm; shu;id; ru;pn; fa;dq; zuo;rv; zhe;lo; shi;oz; wang;at; yong;du; min;vv;	0
+王旁青头戋五一	wang;at; pang;wf; qing;fo; tou;dd; jian;ga; wu;aw; yi;aa;	0
+土士二干十寸雨	tu;ua; shi;ua; er;aa; gan;au; shi;al; cun;ud; yu;ad;	1
+一二还有革字底	yi;aa; er;aa; hai;zb; you;uo; ge;cu; zi;bz; di;gu;	0
+大犬三羊古石厂	da;ar; quan;dd; san;ae; yang;bf; gu;uk; shi;ak; chang;ap;	2
+木丁西	mu;ur; ding;al; xi;ak,wk;	1
+工戈草头右框七	gong;aa; ge;yp; cao;cu; tou;dd; you;uk; kuang;mw; qi;av;	1
+王旁青头戋五一土士二干十寸雨	wang;at; pang;wf; qing;fo; tou;dd; jian;ga; wu;aw; yi;aa; tu;ua; shi;ua; er;aa; gan;au; shi;al; cun;ud; yu;ad;	0
+王旁青头戋五一土士二干十寸雨一二还有革字底大犬三羊古石厂木丁西工戈草头右框七	wang;at; pang;wf; qing;fo; tou;dd; jian;ga; wu;aw; yi;aa; tu;ua; shi;ua; er;aa; gan;au; shi;al; cun;ud; yu;ad; yi;aa; er;aa; hai;zb; you;uo; ge;cu; zi;bz; di;gu; da;ar; quan;dd; san;ae; yang;bf; gu;uk; shi;ak; chang;ap; mu;ur; ding;al; xi;ak,wk; gong;aa; ge;yp; cao;cu; tou;dd; you;uk; kuang;mw; qi;av;	0
+宇浩输入法	yu;by; hao;dk; shu;id; ru;pn; fa;dq;	1
+宇浩输入法作者是朱宇浩	yu;by; hao;dk; shu;id; ru;pn; fa;dq; zuo;rv; zhe;lo; shi;oz; zhu;pw; yu;by; hao;dk;	0
+光華	guang;xe; hua;cf;	1
+星陳	xing;ou; chen;ed;	0
+卿云	qing;pg; yun;ag,es;	16
+识别码	shi;yv; bie;kd; ma;um;	139
+音托	yin;lo; tuo;fq;	0
+回头码	hui;kk; tou;dd; ma;um;	0
+音形码	yin;lo; xing;kp; ma;um;	2
+冰雪拼音	bing;du; xue;ye; pin;fk; yin;lo;	0
+冰雪拼音作者蓝落萧	bing;du; xue;ye; pin;fk; yin;lo; zuo;rv; zhe;lo; lan;cm; luo;ck; xiao;cb;	0
+亾师	wang;vr; shi;lj;	0
+蔃师	qiang;ci; shi;lj;	0
+蒻师	ruo;cg; shi;lj;	0
+爱师	ai;vy; shi;lj;	0
+晡时之光	bu;of; shi;oc; zhi;dn; guang;xe;	0
+鲸师	jing;yx; shi;lj;	0
+清凉鹤	qing;do; liang;dx; he;bn;	0
+九重魔鹤	jiu;pv; zhong;ql; mo;gg; he;bn;	0
+鲸凉鹤	jing;yx; liang;dx; he;bn;	0
+看打	kan;uo; da;fd;	0
+跟打	gen;zg; da;fd;	39
+想打	xiang;mx; da;fd;	565
+自在飞扬	zi;po; zai;ut; fei;vd; yang;fp;	0
+苗师	miao;ct; shi;lj;	1
+墨奇码拆	mo;lt; qi;dk; ma;um; chai;fi;	0
+墨奇码拆字规则	mo;lt; qi;dk; ma;um; chai;fi; zi;bz; gui;fj; ze;bd;	0
+仓输入法	cang;rv; shu;id; ru;pn; fa;dq;	0
+混输模式	hun;db; shu;id; mo;md; shi;yg;	0
+小字集	xiao;lb; zi;bz; ji;rm;	0
+大字集	da;ar; zi;bz; ji;rm;	0
+整句模式	zheng;uv; ju;bk; mo;md; shi;yg;	0
+字词模式	zi;bz; ci;yk; mo;md; shi;yg;	0
+置顶短语	zhi;sq; ding;dy; duan;ub; yu;yk;	0
+方案集	fang;wv; an;bm; ji;rm;	0
+成对符号	cheng;wv; dui;yc; fu;vc; hao;kk;	0
+五选	wu;aw; xuan;ze;	0
+预编辑	yu;yy; bian;sc; ji;ie;	1
+行内编辑	hang;rd; nei;kr; bian;sc; ji;ie;	0
+行内预编辑	hang;rd; nei;kr; yu;yy; bian;sc; ji;ie;	0
+分号键	fen;bd; hao;kk; jian;jy;	1
+词元	ci;yk; yuan;aw;	0
+频控	pin;vy; kong;fg;	9
+词云	ci;yk; yun;ag,es;	133
+词图	ci;yk; tu;kd;	14
+消歧	xiao;do; qi;vv;	9
+介介	jie;rl; jie;rl;	1
