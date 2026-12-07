@@ -149,8 +149,6 @@ GitHub Release 在國內偶爾存取不穩定，推薦使用 GitCode 鏡像倉�
 ```bash
 # 克隆專案（包含子模組）
 git clone --recursive https://github.com/whyjxz15/Xime.git
-# GitHub 加速鏡像（ghfast.top）
-git clone --recursive https://ghfast.top/https://github.com/whyjxz15/Xime.git
 
 # 國內網路可改用 GitCode 鏡像（子模組仍指向 GitHub，必要時自行替換 .gitmodules 中的位址）
 git clone https://gitcode.com/ximeiorg/Xime.git

@@ -149,8 +149,6 @@ GitHub Release 在国内偶尔访问不稳定，推荐使用 GitCode 镜像仓�
 ```bash
 # 克隆项目（包含子模块）
 git clone --recursive https://github.com/whyjxz15/Xime.git
-# GitHub 加速镜像（ghfast.top）
-git clone --recursive https://ghfast.top/https://github.com/whyjxz15/Xime.git
 
 # 国内网络可改用 GitCode 镜像（子模块仍指向 GitHub，必要时自行替换 .gitmodules 中的地址）
 git clone https://gitcode.com/ximeiorg/Xime.git

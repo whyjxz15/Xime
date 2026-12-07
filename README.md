@@ -137,8 +137,6 @@ For detailed documentation, visit [https://ime.ximei.me](https://ime.ximei.me).
 ```bash
 # Clone with submodules
 git clone --recursive https://github.com/whyjxz15/Xime.git
-# Or via GitHub accelerator
-git clone --recursive https://ghfast.top/https://github.com/whyjxz15/Xime.git
 
 # China mirror (submodules still point at GitHub — rewrite .gitmodules if needed)
 git clone https://gitcode.com/ximeiorg/Xime.git
