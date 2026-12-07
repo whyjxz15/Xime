@@ -1,0 +1,344 @@
+metadata:
+  app_name: Xime
+  app_version: ">=3.0.0"
+  platform: android
+  config_version: 1
+
+style:
+  color_scheme: dsh_plain
+
+color_schemes:
+  dsh_plain:
+    name: "点缀蓝幽"
+    primary_color: 0x8FA3BF
+    key_bg_color: 0xFFFFFFFF
+    key_bg_color_dark: 0x2A2E35
+    key_text_color: 0x2B3140
+    key_text_color_dark: 0xE6E9EE
+    candidate_text_color: 0x2B3140
+    candidate_text_color_dark: 0xE6E9EE
+    keyboard_background:
+      type: solid
+      color: 0xE7EAF3
+      color_dark: 0x181B20
+
+keyboard:
+  colors:
+    keyboard_bg_color: 0xE7EAF3
+    keyboard_bg_color_dark: 0x1B1E23
+    key_bg_color: 0xFFFFFFFF
+    key_bg_color_dark: 0x2A2E35
+    special_key_bg_color: 0xE1E6EC
+    special_key_bg_color_dark: 0x30343A
+    candidate_bar_bg_color: 0xE7EAF3
+    candidate_bar_bg_color_dark: 0x1B1E23
+    key_text_color: 0x2B3140
+    key_text_color_dark: 0xE6E9EE
+    candidate_text_color: 0x2B3140
+    candidate_text_color_dark: 0xE6E9EE
+  key:
+    corner_radius: 10
+  shadow: { enabled: true, elevation: 1 }
+
+  # ── 中文 键盘── 
+  qwerty:
+    layout:
+      rows:
+        - [q, w, e, r, t, y, u, i, o, p]
+        - [a, s, d, f, g, h, j, k, l]
+        - [shift, z, x, c, v, b, n, m, delete]
+        - [mode_change, period, cursor_left, spc, cursor_right, earth, enter]
+    keys:
+      q: { tap: "q", long_press: { values: ["Q"] }, swipe_up: "#" }
+      w: { tap: "w", long_press: { values: ["W"] }, swipe_up: "@" }
+      e: { tap: "e", long_press: { values: ["E"] }, swipe_up: "*" }
+      r: { tap: "r", long_press: { values: ["R"] }, swipe_up: "/" }
+      t: { tap: "t", long_press: { values: ["T"] }, swipe_up: "《" }
+      y: { tap: "y", long_press: { values: ["Y"] }, swipe_up: "》" }
+      u: { tap: "u", long_press: { values: ["U"] }, swipe_up: "（" }
+      i: { tap: "i", long_press: { values: ["I"] }, swipe_up: "）" }
+      o: { tap: "o", long_press: { values: ["O"] }, swipe_up: "—", swipe_down: "_" }
+      p: { tap: "p", long_press: { values: ["P"] }, swipe_up: "+", swipe_down: "-" }
+
+      a:
+        {
+          tap: "a",
+          long_press: { values: ["A"] },
+          swipe_up: { action: select_all, label: "▣" },
+          swipe_down: { display: bubble, action: select_all, label: "▣" }
+        }
+      s: { tap: "s", long_press: { values: ["S"] }, swipe_up: "%" }
+      d: { tap: "d", long_press: { values: ["D"] }, swipe_up: "=" }
+      f: { tap: "f", long_press: { values: ["F"] }, swipe_up: "、" }
+      g: { tap: "g", long_press: { values: ["G"] }, swipe_up: "～" }
+      h: { tap: "h", long_press: { values: ["H"] }, swipe_up: "；" }
+      j: { tap: "j", long_press: { values: ["J"] }, swipe_up: "：" }
+      k: { tap: "k", long_press: { values: ["K"] }, swipe_up: "“" }
+      l: { tap: "l", long_press: { values: ["L"] }, swipe_up: "”" }
+
+      z:
+        {
+          tap: "z",
+          long_press: { values: ["Z"] },
+          swipe_up: { action: undo, label: "↩" },
+          swipe_down: { display: bubble, action: undo, label: "↩" }
+        }
+      x:
+        {
+          tap: "x",
+          long_press: { values: ["X"] },
+          swipe_up: { action: cut, label: "✂" },
+          swipe_down: { display: bubble, action: cut, label: "✂" }
+        }
+      c:
+        {
+          tap: "c",
+          long_press: { values: ["C", "℃"] },
+          swipe_up: { action: copy, label: "❐" },
+          swipe_down: { display: bubble, action: copy, label: "❐" }
+        }
+      v:
+        {
+          tap: "v",
+          long_press: { values: ["V"] },
+          swipe_up: { action: paste, label: "☑" },
+          swipe_down: { display: bubble, action: paste, label: "☑" }
+        }
+      b:
+        {
+          tap: "b",
+          long_press: { values: ["B"] },
+          swipe_up: { action: newline, label: "↵" },
+          swipe_down: { display: bubble, action: newline, label: "↵" }
+        }
+      n:
+        {
+          tap: "n",
+          long_press: { values: ["N"] },
+          swipe_up: { label: "⊕", action: repeat },
+          swipe_down: { display: bubble, label: "⊕", action: repeat }
+        }
+      m: { tap: "m", long_press: { values: ["M"] }, swipe_up: "？", swipe_down: "！" }
+
+      delete:
+        {
+          width: 1.4,
+          background: 0xE1E6EC,
+          background_dark: 0x30343A
+        }
+
+      shift: { background: 0xE1E6EC, background_dark: 0x30343A }
+      cursor_left: { background: 0xE1E6EC, background_dark: 0x30343A }
+      cursor_right: { background: 0xE1E6EC, background_dark: 0x30343A }
+      mode_change:
+        { background: 0xE1E6EC, background_dark: 0x30343A,
+          tap: { label: "123", action: command,
+            value: mode_change_number, bubble: false } }
+      period: { width: 0.8, tap: { label: "⊙", value: "，" }, swipe_up: "。" }
+
+      # 空格：单击上屏空格，键面 ❖；长按切数字面板
+      spc:
+        {
+          width: 1.5,
+          background: 0xD2E3F5,
+          background_dark: 0x2F4155,
+          tap: { label: "❖", action: space },
+          long_press: { display: bubble, values: [ { label: "符号", action: switch_route, value: symbol } ] },
+          swipe_up: { label: "↑", action: commit, display: bubble, bubble: false },
+          swipe_down: { label: "↓", action: commit, display: bubble, bubble: false },
+          swipe_left: { label: "←", action: commit, display: bubble, bubble: false },
+          swipe_right: { label: "→", action: commit, display: bubble, bubble: false }
+        }
+
+      earth: { tap: { label: "∞", action: toggle_ascii } }
+      enter:
+        { background: 0xE1E6EC, background_dark: 0x30343A,
+          tap: { action: enter, label: "↵" } }
+
+  # ── 英文键盘 ──
+  qwerty_en:
+    layout:
+      rows:
+        - [q, w, e, r, t, y, u, i, o, p]
+        - [a, s, d, f, g, h, j, k, l]
+        - [shift, z, x, c, v, b, n, m, delete]
+        - [mode_change, period, cursor_left, ❖, cursor_right, earth, enter]
+    keys:
+      q: { tap: "q", long_press: { values: ["Q"] }, swipe_up: "#" }
+      w: { tap: "w", long_press: { values: ["W"] }, swipe_up: "@" }
+      e: { tap: "e", long_press: { values: ["E"] }, swipe_up: "*" }
+      r: { tap: "r", long_press: { values: ["R"] }, swipe_up: "/" }
+      t: { tap: "t", long_press: { values: ["T"] }, swipe_up: "{" }
+      y: { tap: "y", long_press: { values: ["Y"] }, swipe_up: "}" }
+      u: { tap: "u", long_press: { values: ["U"] }, swipe_up: "(", swipe_down: "["  }
+      i: { tap: "i", long_press: { values: ["I"] }, swipe_up: ")", swipe_down: "]" }
+      o: { tap: "o", long_press: { values: ["O"] }, swipe_up: "<", swipe_down: "_" }
+      p: { tap: "p", long_press: { values: ["P"] }, swipe_up: ">" }
+
+      a:
+        {
+          tap: "a",
+          long_press: { values: ["A"] },
+          swipe_up: { action: select_all, label: "▣" },
+          swipe_down: { display: bubble, action: select_all, label: "▣" }
+        }
+      s: { tap: "s", long_press: { values: ["S"] }, swipe_up: "&" }
+      d: { tap: "d", long_press: { values: ["D"] }, swipe_up: "=" }
+      f: { tap: "f", long_press: { values: ["F"] }, swipe_up: "\\" }
+      g: { tap: "g", long_press: { values: ["G"] }, swipe_up: "~" }
+      h: { tap: "h", long_press: { values: ["H"] }, swipe_up: ";" }
+      j: { tap: "j", long_press: { values: ["J"] }, swipe_up: ":" }
+      k: { tap: "k", long_press: { values: ["K"] }, swipe_up: "\"" }
+      l: { tap: "l", long_press: { values: ["L"] }, swipe_up: "%" }
+
+      z:
+        {
+          tap: "z",
+          long_press: { values: ["Z"] },
+          swipe_up: { action: undo, label: "↩" },
+          swipe_down: { display: bubble, action: undo, label: "↩" }
+        }
+      x:
+        {
+          tap: "x",
+          long_press: { values: ["X"] },
+          swipe_up: { action: cut, label: "✂" },
+          swipe_down: { display: bubble, action: cut, label: "✂" }
+        }
+      c:
+        {
+          tap: "c",
+          long_press: { values: ["C", "℃"] },
+          swipe_up: { action: copy, label: "❐" },
+          swipe_down: { display: bubble, action: copy, label: "❐" }
+        }
+      v:
+        {
+          tap: "v",
+          long_press: { values: ["V"] },
+          swipe_up: { action: paste, label: "☑" },
+          swipe_down: { display: bubble, action: paste, label: "☑" }
+        }
+      b:
+        {
+          tap: "b",
+          long_press: { values: ["B"] },
+          swipe_up: { action: newline, label: "↵" },
+          swipe_down: { display: bubble, action: newline, label: "↵" }
+        }
+      n:
+        {
+          tap: "n",
+          long_press: { values: ["N"] },
+          swipe_up: { label: "⊕", action: repeat },
+          swipe_down: { display: bubble, label: "⊕", action: repeat }
+        }
+      m: { tap: "m", long_press: { values: ["M"] }, swipe_up: "?", swipe_down: "!" }
+
+      delete:
+        {
+          width: 1.4,
+          background: 0xE1E6EC,
+          background_dark: 0x30343A
+        }
+
+      shift: { background: 0xE1E6EC, background_dark: 0x30343A }
+      cursor_left: { background: 0xE1E6EC, background_dark: 0x30343A }
+      cursor_right: { background: 0xE1E6EC, background_dark: 0x30343A }
+      mode_change:
+        { background: 0xE1E6EC, background_dark: 0x30343A,
+          tap: { label: "123", action: command,
+            value: mode_change_number, bubble: false } }
+      period: { width: 0.8, tap: { label: "⊙", value: "," }, swipe_up: "." }
+
+      # 怪招：英文键面取 id 首字，故 id 径用 ❖
+      "❖":
+        {
+          width: 1.5,
+          background: 0xD2E3F5,
+          background_dark: 0x2F4155,
+          tap: { action: space },
+          long_press: { display: bubble, values: [ { label: "符号", action: switch_route, value: symbol } ] },
+          swipe_up: { label: "↑", action: commit, display: bubble, bubble: false },
+          swipe_down: { label: "↓", action: commit, display: bubble, bubble: false },
+          swipe_left: { label: "←", action: commit, display: bubble, bubble: false },
+          swipe_right: { label: "→", action: commit, display: bubble, bubble: false }
+        }
+
+      earth: { tap: { label: "∞", action: toggle_ascii } }
+      enter:
+        { background: 0xE1E6EC, background_dark: 0x30343A,
+          tap: { action: enter, label: "↵" } }
+
+  # ── 数字符号面板 ──
+  number:
+    type: columns
+    layout:
+      left:
+        - ["+", "-", "*", "/", "@"]
+        - back
+      rows:
+        - [1, 2, 3]
+        - [4, 5, 6]
+        - [7, 8, 9]
+        - [0, "❖", "."]
+      right: [delete, open_symbols, emoji, "↵"]
+    keys:
+      # 1–0 数字键矮键：height 0.67
+      "1": { height: 0.67 }
+      "2": { height: 0.67 }
+      "3": { height: 0.67 }
+      "4": { height: 0.67 }
+      "5": { height: 0.67 }
+      "6": { height: 0.67 }
+      "7": { height: 0.67 }
+      "8": { height: 0.67 }
+      "9": { height: 0.67 }
+      "0": { height: 0.67 }
+      "+": { background: 0xE1E6EC, background_dark: 0x30343A }
+      "-": { background: 0xE1E6EC, background_dark: 0x30343A }
+      "*": { background: 0xE1E6EC, background_dark: 0x30343A }
+      "/": { background: 0xE1E6EC, background_dark: 0x30343A }
+      "@": { background: 0xE1E6EC, background_dark: 0x30343A }
+      delete: { background: 0xE1E6EC, background_dark: 0x30343A }
+      open_symbols:
+        {
+          background: 0xE1E6EC,
+          background_dark: 0x30343A,
+          tap: { label: "☯", action: switch_route, value: symbol }
+        }
+      emoji: { background: 0xE1E6EC, background_dark: 0x30343A }
+      back: { background: 0xE1E6EC, background_dark: 0x30343A }
+      "❖":
+        {
+          background: 0xE1E6EC,
+          background_dark: 0x30343A,
+          tap: { label: "❖", action: space },
+          long_press:
+            { display: bubble,
+              values: [ { label: "返回",
+                action: command,
+                value: mode_change } ] },
+          swipe_up:
+            { action: command, value: mode_change,
+              label: "返回" }
+        }
+      "↵":
+        {
+          background: 0xE1E6EC,
+          background_dark: 0x30343A,
+          tap: { label: "↵", action: enter }
+        }
+  # 1–0 数字键矮键：height 0.67（键高参数）
+  common_symbols:
+    keys:
+      "1": { height: 0.67 }
+      "2": { height: 0.67 }
+      "3": { height: 0.67 }
+      "4": { height: 0.67 }
+      "5": { height: 0.67 }
+      "6": { height: 0.67 }
+      "7": { height: 0.67 }
+      "8": { height: 0.67 }
+      "9": { height: 0.67 }
+      "0": { height: 0.67 }

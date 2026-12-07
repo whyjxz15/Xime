@@ -29,16 +29,16 @@ keyboard:
         - [mode_change, comma, space, earth, enter]
     keys:
       # 数字行：点按上屏数字，长按弹出对应符号
-      "1": { tap: "1", long_press: { display: "bubble", values: ["1", "!"] } }
-      "2": { tap: "2", long_press: { display: "bubble", values: ["2", "@"] } }
-      "3": { tap: "3", long_press: { display: "bubble", values: ["3", "#"] } }
-      "4": { tap: "4", long_press: { display: "bubble", values: ["4", "$"] } }
-      "5": { tap: "5", long_press: { display: "bubble", values: ["5", "%"] } }
-      "6": { tap: "6", long_press: { display: "bubble", values: ["6", "^"] } }
-      "7": { tap: "7", long_press: { display: "bubble", values: ["7", "&"] } }
-      "8": { tap: "8", long_press: { display: "bubble", values: ["8", "*"] } }
-      "9": { tap: "9", long_press: { display: "bubble", values: ["9", "("] } }
-      "0": { tap: "0", long_press: { display: "bubble", values: ["0", ")"] } }
+      "1": { tap: "1", long_press: { display: "bubble", values: ["1", "!"] }, height: 0.67 }
+      "2": { tap: "2", long_press: { display: "bubble", values: ["2", "@"] }, height: 0.67 }
+      "3": { tap: "3", long_press: { display: "bubble", values: ["3", "#"] }, height: 0.67 }
+      "4": { tap: "4", long_press: { display: "bubble", values: ["4", "$"] }, height: 0.67 }
+      "5": { tap: "5", long_press: { display: "bubble", values: ["5", "%"] }, height: 0.67 }
+      "6": { tap: "6", long_press: { display: "bubble", values: ["6", "^"] }, height: 0.67 }
+      "7": { tap: "7", long_press: { display: "bubble", values: ["7", "&"] }, height: 0.67 }
+      "8": { tap: "8", long_press: { display: "bubble", values: ["8", "*"] }, height: 0.67 }
+      "9": { tap: "9", long_press: { display: "bubble", values: ["9", "("] }, height: 0.67 }
+      "0": { tap: "0", long_press: { display: "bubble", values: ["0", ")"] }, height: 0.67 }
 
   # ── 英文键盘 ──
   qwerty_en:
@@ -51,13 +51,13 @@ keyboard:
         - [mode_change, comma, space, earth, enter]
     keys:
       # 数字行：点按直接上屏
-      "1": { tap: "1" }
-      "2": { tap: "2" }
-      "3": { tap: "3" }
-      "4": { tap: "4" }
-      "5": { tap: "5" }
-      "6": { tap: "6" }
-      "7": { tap: "7" }
-      "8": { tap: "8" }
-      "9": { tap: "9" }
-      "0": { tap: "0" }
+      "1": { tap: "1", height: 0.67 }
+      "2": { tap: "2", height: 0.67 }
+      "3": { tap: "3", height: 0.67 }
+      "4": { tap: "4", height: 0.67 }
+      "5": { tap: "5", height: 0.67 }
+      "6": { tap: "6", height: 0.67 }
+      "7": { tap: "7", height: 0.67 }
+      "8": { tap: "8", height: 0.67 }
+      "9": { tap: "9", height: 0.67 }
+      "0": { tap: "0", height: 0.67 }
