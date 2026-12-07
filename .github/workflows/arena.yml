@@ -6,6 +6,7 @@ on:
       - arena/*
     paths-ignore:
       - 'schemes/**'
+      - '台账.md'
   workflow_dispatch:
 
 permissions:
