@@ -342,7 +342,7 @@ internal object UiTextFallback {
         R.string.s_weichengnianren to "未成年人保护",
         R.string.s_weichengnianrenshuoming to "曦码不面向 14 周岁以下儿童单独提供服务，也不会有意收集儿童个人信息。若监护人发现有相关情况，可通过下方渠道联系我们处理。",
         R.string.s_celuegengxin to "策略更新与联系",
-        R.string.s_celuegengxinshuoming to "本策略随功能变化更新，重大变更会在应用内提示。对隐私有疑问或需行使上述权利，可通过 GitHub 仓库 github.com/ximeiorg/Xime 提交 issue，或联系维护者 github.com/kingzcheung。",
+        R.string.s_celuegengxinshuoming to "本策略随功能变化更新，重大变更会在应用内提示。对隐私有疑问或需行使上述权利，可通过 GitHub 仓库 github.com/whyjxz15/Xime 提交 issue，或联系维护者 github.com/kingzcheung。",
         R.string.s_kaiyuan to "开源",
         R.string.s_ximashikaiyuanruanjian_yuandai_3c8a7 to "曦码是开源软件，源代码公开可审计，你可以自行构建并核对上述行为。",
         R.string.s_gengxinriqi_2026nian4yue to "更新日期：2026年11月",

@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://gitcode.com/ximeiorg/Xime/releases"><img alt="China mirror" src="https://img.shields.io/badge/China%20mirror-GitCode-FC5531?logo=git&logoColor=white"></a>
-  <a href="https://github.com/ximeiorg/Xime/releases"><img alt="Release" src="https://img.shields.io/github/v/release/ximeiorg/Xime?label=release&color=2ea44f"></a>
+  <a href="https://github.com/whyjxz15/Xime/releases"><img alt="Release" src="https://img.shields.io/github/v/release/whyjxz15/Xime?label=release&color=2ea44f"></a>
   <a href="https://github.com/ximeiorg/Xime/actions/workflows/build.yml"><img alt="Build" src="https://img.shields.io/github/actions/workflow/status/ximeiorg/Xime/build.yml?label=build"></a>
   <img alt="Android 9.0+" src="https://img.shields.io/badge/Android-9.0%2B%20%7C%20API%2028-3DDC84?logo=android&logoColor=white">
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-GPL--3.0-blue"></a>
@@ -96,7 +96,7 @@ Choose the APK matching your device architecture:
 
 ### From Releases
 
-1. Download the latest APK from [Releases](https://github.com/ximeiorg/Xime/releases)
+1. Download the latest APK from [Releases](https://github.com/whyjxz15/Xime/releases)
 2. Install the application
 3. Enable Xime in system input method settings
 4. Set Xime as the current input method
@@ -136,7 +136,9 @@ For detailed documentation, visit [https://ime.ximei.me](https://ime.ximei.me).
 
 ```bash
 # Clone with submodules
-git clone --recursive https://github.com/ximeiorg/Xime.git
+git clone --recursive https://github.com/whyjxz15/Xime.git
+# Or via GitHub accelerator
+git clone --recursive https://ghfast.top/https://github.com/whyjxz15/Xime.git
 
 # China mirror (submodules still point at GitHub — rewrite .gitmodules if needed)
 git clone https://gitcode.com/ximeiorg/Xime.git

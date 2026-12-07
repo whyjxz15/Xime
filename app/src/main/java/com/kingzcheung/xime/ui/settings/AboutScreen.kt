@@ -83,7 +83,7 @@ object AppInfo {
         LicenseItem(
             name = tr(R.string.s_xima),
             license = "GPL-3.0",
-            url = "https://github.com/ximeiorg/Xime"
+            url = "https://github.com/whyjxz15/Xime"
         ),
         LicenseItem(
             name = "librime",
@@ -233,7 +233,7 @@ fun AboutContent(
                         Row(
                             modifier = Modifier
                                 .fillMaxWidth()
-                                .clickable { uriHandler.openUri("https://github.com/ximeiorg/Xime/releases") },
+                                .clickable { uriHandler.openUri("https://github.com/whyjxz15/Xime/releases") },
                             horizontalArrangement = Arrangement.Center,
                             verticalAlignment = Alignment.CenterVertically
                         ) {
@@ -313,7 +313,7 @@ fun AboutContent(
                     modifier = Modifier
                         .fillMaxWidth()
                         .clickable {
-                            uriHandler.openUri("https://github.com/ximeiorg/Xime")
+                            uriHandler.openUri("https://github.com/whyjxz15/Xime")
                         },
                     colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)
                 ) {
@@ -336,7 +336,7 @@ fun AboutContent(
                                 fontWeight = FontWeight.Medium
                             )
                             Text(
-                                text = "github.com/ximeiorg/Xime",
+                                text = "github.com/whyjxz15/Xime",
                                 fontSize = 12.sp,
                                 color = settingsSecondaryColor()
                             )

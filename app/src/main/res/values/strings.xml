@@ -342,7 +342,7 @@
     <string name="s_weichengnianren">未成年人保护</string>
     <string name="s_weichengnianrenshuoming">曦码不面向 14 周岁以下儿童单独提供服务，也不会有意收集儿童个人信息。若监护人发现有相关情况，可通过下方渠道联系我们处理。</string>
     <string name="s_celuegengxin">策略更新与联系</string>
-    <string name="s_celuegengxinshuoming">本策略随功能变化更新，重大变更会在应用内提示。对隐私有疑问或需行使上述权利，可通过 GitHub 仓库 github.com/ximeiorg/Xime 提交 issue，或联系维护者 github.com/kingzcheung。</string>
+    <string name="s_celuegengxinshuoming">本策略随功能变化更新，重大变更会在应用内提示。对隐私有疑问或需行使上述权利，可通过 GitHub 仓库 github.com/whyjxz15/Xime 提交 issue，或联系维护者 github.com/kingzcheung。</string>
     <string name="s_kaiyuan">开源</string>
     <string name="s_ximashikaiyuanruanjian_yuandai_3c8a7">曦码是开源软件，源代码公开可审计，你可以自行构建并核对上述行为。</string>
     <string name="s_gengxinriqi_2026nian4yue">更新日期：2026年11月</string>

@@ -342,7 +342,7 @@
     <string name="s_weichengnianren">未成年人保護</string>
     <string name="s_weichengnianrenshuoming">曦碼不面向 14 歲以下兒童單獨提供服務，也不會有意收集兒童個人資訊。若監護人發現有相關情況，可透過下方渠道聯絡我們處理。</string>
     <string name="s_celuegengxin">策略更新與聯絡</string>
-    <string name="s_celuegengxinshuoming">本策略隨功能變化更新，重大變更會在應用程式內提示。對隱私有意見或需行使上述權利，可透過 GitHub 儲存庫 github.com/ximeiorg/Xime 提交 issue，或聯絡維護者 github.com/kingzcheung。</string>
+    <string name="s_celuegengxinshuoming">本策略隨功能變化更新，重大變更會在應用程式內提示。對隱私有意見或需行使上述權利，可透過 GitHub 儲存庫 github.com/whyjxz15/Xime 提交 issue，或聯絡維護者 github.com/kingzcheung。</string>
     <string name="s_kaiyuan">開源</string>
     <string name="s_ximashikaiyuanruanjian_yuandai_3c8a7">曦碼是開源軟件，原始碼公開可審計，你可以自行建置並核對上述行為。</string>
     <string name="s_gengxinriqi_2026nian4yue">更新日期：2026年11月</string>

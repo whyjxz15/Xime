@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://gitcode.com/ximeiorg/Xime/releases"><img alt="国内下载" src="https://img.shields.io/badge/%E5%9B%BD%E5%86%85%E4%B8%8B%E8%BD%BD-GitCode%20%E9%95%9C%E5%83%8F-FC5531?logo=git&logoColor=white"></a>
-  <a href="https://github.com/ximeiorg/Xime/releases"><img alt="Release" src="https://img.shields.io/github/v/release/ximeiorg/Xime?label=release&color=2ea44f"></a>
+  <a href="https://github.com/whyjxz15/Xime/releases"><img alt="Release" src="https://img.shields.io/github/v/release/whyjxz15/Xime?label=release&color=2ea44f"></a>
   <a href="https://github.com/ximeiorg/Xime/actions/workflows/build.yml"><img alt="Build" src="https://img.shields.io/github/actions/workflow/status/ximeiorg/Xime/build.yml?label=build"></a>
   <img alt="Android 9.0+" src="https://img.shields.io/badge/Android-9.0%2B%20%7C%20API%2028-3DDC84?logo=android&logoColor=white">
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-GPL--3.0-blue"></a>
@@ -112,7 +112,7 @@
 
 ### 从 Release 下载
 
-1. 在 [Releases](https://github.com/ximeiorg/Xime/releases) 页面下载最新版本的 APK
+1. 在 [Releases](https://github.com/whyjxz15/Xime/releases) 页面下载最新版本的 APK
 2. 安装应用
 3. 在系统设置中启用 Xime 输入法
 4. 将 Xime 设为当前输入法
@@ -148,7 +148,9 @@ GitHub Release 在国内偶尔访问不稳定，推荐使用 GitCode 镜像仓�
 
 ```bash
 # 克隆项目（包含子模块）
-git clone --recursive https://github.com/ximeiorg/Xime.git
+git clone --recursive https://github.com/whyjxz15/Xime.git
+# GitHub 加速镜像（ghfast.top）
+git clone --recursive https://ghfast.top/https://github.com/whyjxz15/Xime.git
 
 # 国内网络可改用 GitCode 镜像（子模块仍指向 GitHub，必要时自行替换 .gitmodules 中的地址）
 git clone https://gitcode.com/ximeiorg/Xime.git
