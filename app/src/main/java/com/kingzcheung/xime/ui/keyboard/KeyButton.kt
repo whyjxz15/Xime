@@ -338,7 +338,7 @@ fun KeyButton(
         Box(
             modifier = modifier
                 .then(
-                    if (keyHeightMultiplier < 1f) Modifier.height((KeyboardDimensions.KeyHeight * keyHeightMultiplier).dp)
+                    if (keyHeightMultiplier < 1f) Modifier.height(KeyboardDimensions.KeyHeight * keyHeightMultiplier)
                     else Modifier.fillMaxHeight()
                 )
                 .fillMaxWidth()
@@ -671,7 +671,7 @@ fun SwipeableKeyButton(
     BoxWithConstraints(
         modifier = modifier
             .then(
-                if (keyHeightMultiplier < 1f) Modifier.height((KeyboardDimensions.KeyHeight * keyHeightMultiplier).dp)
+                if (keyHeightMultiplier < 1f) Modifier.height(KeyboardDimensions.KeyHeight * keyHeightMultiplier)
                 else Modifier.fillMaxHeight()
             )
             .fillMaxWidth()
@@ -1955,7 +1955,7 @@ fun SwipeableKeyButtonLandscape(
     BoxWithConstraints(
         modifier = modifier
             .then(
-                if (keyHeightMultiplier < 1f) Modifier.height((KeyboardDimensions.KeyHeight * keyHeightMultiplier).dp)
+                if (keyHeightMultiplier < 1f) Modifier.height(KeyboardDimensions.KeyHeight * keyHeightMultiplier)
                 else Modifier.fillMaxHeight()
             )
             .fillMaxWidth()
